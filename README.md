@@ -24,3 +24,7 @@ The purpose of this project is to organize software documentation using structur
 
 ## Author
 Muhammad Sulaiman
+## PDF Documentation
+
+- [View SmartBank Documentation (PDF)](out/pdf-css-html5/SmartBank.pdf)
+- [View Release Notes (PDF)](out/topic-pdf-css-html5/smartbank_release_notes.pdf)
