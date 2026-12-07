@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic id="smartbank_administrator_guide">
+    <title>SmartBank Administrator Guide</title>
+    <body>
+        <section id="section_ft2_y34_clc">
+            <title>1. Introduction</title>
+            <p>The SmartBank Administrator Guide explains how administrators manage and maintain the
+                SmartBank digital banking application.</p>
+            <p>This guide provides instructions for managing customer accounts, monitoring
+                transactions, reviewing application activities, and maintaining customer
+                information.
+            </p>
+        </section>
+        <section id="section_hrk_cj4_clc">
+            <title>2. Purpose of This Guide</title>
+            <p>This guide helps administrators understand their responsibilities and perform
+                administrative tasks efficiently. It provides clear instructions for managing the
+                application's administrative features.
+            </p>
+        </section>
+        <section id="section_ypq_xj4_clc">
+            <title>3. Administrator Responsibilities</title>
+            <p> Administrators are responsible for:</p>
+            <p>
+                <ol>
+                    <li>
+                        <p>Managing customer accounts.</p>
+                    </li>
+                    <li>
+                        <p>Reviewing customer information.</p>
+                    </li>
+                    <li>
+                        <p>Monitoring banking transactions.</p>
+                    </li>
+                    <li>
+                        <p>Managing user access.</p>
+                    </li>
+                    <li>
+                        <p>Reviewing application activities.</p>
+                    </li>
+                    <li>
+                        <p>Handling customer-related issues.</p>
+                    </li>
+                    <li>
+                        <p>Maintaining application information.
+                        </p>
+                    </li>
+                </ol>
+            </p>
+        </section>
+        <section id="section_qqs_fj4_clc">
+            <title>4. Administrator Login</title>
+            <p>Follow these steps to access the administrator account:</p>
+            <p>
+                <ol>
+                    <li>
+                        <p>Open the SmartBank application.</p>
+                    </li>
+                    <li>
+                        <p>Navigate to the administrator login page.</p>
+                    </li>
+                    <li>
+                        <p>Enter the administrator username.</p>
+                    </li>
+                    <li>
+                        <p>Enter the administrator password.</p>
+                    </li>
+                    <li>
+                        <p>Click Login.</p>
+                    </li>
+                    <li>
+                        <p>After successful authentication, the administrator dashboard will appear.
+                        </p>
+                    </li>
+                </ol>
+            </p>
+        </section>
+        <section id="section_jqs_fj4_clc">
+            <p> </p>
+        </section>
+        <section id="section_t3t_3j4_clc">
+            <title>5. Administrator Dashboard</title>
+            <p>The administrator dashboard provides an overview of application activities.</p>
+            <p>It displays the following information:</p>
+            <ul id="ul_sjq_mj4_clc">
+                <li>
+                    <p>View registered customers.</p>
+                </li>
+                <li>
+                    <p>Search for customers.</p>
+                </li>
+                <li>
+                    <p>View customer details.</p>
+                </li>
+                <li>
+                    <p>Update customer information.</p>
+                </li>
+                <li>
+                    <p>Review customer account status.</p>
+                </li>
+            </ul>
+        </section>
+        <section id="section_n3t_3j4_clc">
+            <p> </p>
+        </section>
+        <section id="section_dw5_ck4_clc">
+            <title>6. Customer Management</title>
+            <p>The Customer Management module allows administrators to manage customer
+                information.</p>
+            <p>Administrators can:</p>
+            <p>
+                <ol id="ol_rb4_hk4_clc">
+                    <li>
+                        <p>View registered customers.</p>
+                    </li>
+                    <li>
+                        <p>Search for customers.</p>
+                    </li>
+                    <li>
+                        <p>View customer details.</p>
+                    </li>
+                    <li>
+                        <p>Update customer information.</p>
+                    </li>
+                    <li>
+                        <p>Review customer account status.
+                        </p>
+                    </li>
+                </ol>
+            </p>
+        </section>
+        <section id="section_jr5_nj4_clc">
+            <title>7. Account Management</title>
+            <p>The Account Management module helps administrators review customer account
+                information.</p>
+            <p>Administrators can:</p>
+            <p>
+                <ol>
+                    <li>
+                        <p>View customer account details.</p>
+                    </li>
+                    <li>
+                        <p>Check account status.</p>
+                    </li>
+                    <li>
+                        <p>Review account information.</p>
+                    </li>
+                    <li>
+                        <p>Identify inactive accounts.</p>
+                    </li>
+                    <li>
+                        <p>Update permitted account details.</p>
+                    </li>
+                </ol>
+            </p>
+        </section>
+        <section id="section_br5_nj4_clc">
+            <p> </p>
+        </section>
+        <section id="section_h3d_rj4_clc">
+            <title>8. Transaction Monitoring</title>
+            <p>The Transaction Monitoring module allows administrators to review banking
+                transactions.</p>
+            <p>Follow these steps:</p>
+            <p>
+                <ol>
+                    <li>
+                        <p>Open the administrator dashboard.</p>
+                    </li>
+                    <li>
+                        <p>Select Transaction Management.</p>
+                    </li>
+                    <li>
+                        <p>View the transaction list.</p>
+                    </li>
+                    <li>
+                        <p>Search for a specific transaction.</p>
+                    </li>
+                    <li>
+                        <p>Review the transaction amount, date, and status.</p>
+                    </li>
+                    <li>
+                        <p>Open transaction details when required.</p>
+                    </li>
+                </ol>
+            </p>
+        </section>
+        <section id="section_xhd_rj4_clc">
+            <p> </p>
+        </section>
+        <section id="section_tgr_4k4_clc">
+            <title>9. User Access Management</title>
+            <p>User Access Management helps administrators control access to the application.</p>
+            <p>Administrators can:</p>
+            <p>
+                <ol>
+                    <li>
+                        <p>View registered users.</p>
+                    </li>
+                    <li>
+                        <p>Review user roles.</p>
+                    </li>
+                    <li>
+                        <p>Manage permitted access.</p>
+                    </li>
+                    <li>
+                        <p>Update user status.</p>
+                    </li>
+                    <li>
+                        <p>Review access-related activities.</p>
+                    </li>
+                </ol>
+            </p>
+        </section>
+        <section id="section_lgr_4k4_clc">
+            <p> </p>
+        </section>
+        <section id="section_rhm_sk4_clc">
+            <title>10. Notification Management</title>
+            <p>Administrators can manage important application notifications.</p>
+            <p>They can:</p>
+            <p>
+                <ol>
+                    <li>
+                        <p>View existing notifications.</p>
+                    </li>
+                    <li>
+                        <p>Create new announcements.</p>
+                    </li>
+                    <li>
+                        <p>Update notification information.</p>
+                    </li>
+                    <li>
+                        <p>Publish important service updates.</p>
+                    </li>
+                    <li>
+                        <p>Review notification status.</p>
+                    </li>
+                </ol>
+            </p>
+        </section>
+        <section id="section_hhm_sk4_clc">
+            <p> </p>
+        </section>
+        <section id="section_bms_vk4_clc">
+            <title>11. Security Guidelines</title>
+            <p>Administrators should follow these security practices:</p>
+            <ul id="ul_gjq_xk4_clc">
+                <li>
+                    <p>Use strong passwords.</p>
+                </li>
+                <li>
+                    <p>Never share administrator login credentials.</p>
+                </li>
+                <li>
+                    <p>Log out after completing administrative tasks.</p>
+                </li>
+                <li>
+                    <p>Review account activities regularly.</p>
+                </li>
+                <li>
+                    <p>Provide access only to authorized users.</p>
+                </li>
+                <li>
+                    <p>Protect confidential customer information.</p>
+                </li>
+            </ul>
+        </section>
+        <section id="section_sls_vk4_clc">
+            <p><xref href="smartbank_security_guide.dita">If you need more information about
+                    application security, refer to the SmartBank Security Guide. </xref>
+            </p>
+        </section>
+        <section id="section_t31_zk4_clc">
+            <title>12. Troubleshooting</title>
+            <p>The following table describes common administrative issues and their solutions.</p>
+            <p>
+                <table frame="all" rowsep="1" colsep="1" id="table_fbk_fl4_clc">
+                    <tgroup cols="2">
+                        <colspec colname="c1" colnum="1" colwidth="1*"/>
+                        <colspec colname="c2" colnum="2" colwidth="1*"/>
+                        <thead>
+                            <row>
+                                <entry>Issue</entry>
+                                <entry>Recommended solution</entry>
+                            </row>
+                        </thead>
+                        <tbody>
+                            <row>
+                                <entry>Unable to log in</entry>
+                                <entry>Verify username and password.</entry>
+                            </row>
+                            <row>
+                                <entry>Dashboard not loading</entry>
+                                <entry>Refresh the application.</entry>
+                            </row>
+                            <row>
+                                <entry>Customer details not displaying</entry>
+                                <entry>Check the customer record and try again.</entry>
+                            </row>
+                            <row>
+                                <entry>Transaction details unavailable</entry>
+                                <entry>Verify the transaction reference.</entry>
+                            </row>
+                            <row>
+                                <entry>Notifications not appearing</entry>
+                                <entry>Check notification settings.</entry>
+                            </row>
+                        </tbody>
+                    </tgroup>
+                </table>
+            </p>
+        </section>
+        <section id="section_k31_zk4_clc">
+            <p> </p>
+        </section>
+        <section id="section_u4c_4l4_clc">
+            <title>13. Best Practices</title>
+            <p>Administrators should:</p>
+            <p>
+                <ol id="ol_tvy_pl4_clc">
+                    <li>
+                        <p>Review customer information regularly.</p>
+                    </li>
+                    <li>
+                        <p>Monitor transactions carefully.</p>
+                    </li>
+                    <li>
+                        <p>Maintain accurate application records.</p>
+                    </li>
+                    <li>
+                        <p>Follow security guidelines.</p>
+                    </li>
+                    <li>
+                        <p>Report unusual activities.</p>
+                    </li>
+                    <li>
+                        <p>Keep administrative information updated.</p>
+                    </li>
+                </ol>
+            </p>
+        </section>
+        <section id="section_i4c_4l4_clc">
+            <p> </p>
+        </section>
+        <section id="section_cvq_ql4_clc">
+            <title>14. Conclusion</title>
+            <p>The SmartBank Administrator Guide provides instructions for managing customer
+                accounts, monitoring transactions, controlling user access, and maintaining
+                application information.</p>
+            <p>By following these guidelines, administrators can manage the application efficiently
+                and maintain a secure banking environment.</p>
+        </section>
+        <section id="section_r5q_ql4_clc">
+            <p> </p>
+        </section>
+    </body>
+</topic>

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?><?workdir /C:\Users\MUHAMMAD SULIMAN\OneDrive\Desktop\SmartBank_Technical_Documentation\temp\topic-pdf-css-html5?><?workdir-uri file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/temp/topic-pdf-css-html5/?><?path2project?><?path2project-uri ./?><?path2rootmap-uri ./?><?doctype-public -//OASIS//DTD DITA Reference//EN?><?doctype-system reference.dtd?><reference xmlns:dita-ot="http://dita-ot.sourceforge.net/ns/201007/dita-ot" xmlns:ditaarch="http://dita.oasis-open.org/architecture/2005/" class="- topic/topic       reference/reference " ditaarch:DITAArchVersion="1.3" domains="(topic reference) (topic abbrev-d) a(props deliveryTarget) (topic equation-d) (topic hazard-d) (topic hi-d) (topic indexing-d) (topic markup-d) (topic mathml-d) (topic pr-d) (topic relmgmt-d) (topic sw-d) (topic svg-d) (topic ui-d) (topic ut-d) (topic markup-d xml-d)" id="smartbank_release_notes" specializations="@props/deliveryTarget" xtrc="reference:1;3:41" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+    <title class="- topic/title " xtrc="title:1;4:12" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">SmartBank Release Notes</title>
+    <refbody class="- topic/body        reference/refbody " xtrc="refbody:1;5:14" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+        <section class="- topic/section " id="section_r4w_w4p_clc" xtrc="section:1;6:43" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+            <title class="- topic/title " xtrc="title:2;7:20" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">1. Introduction</title>
+            <p class="- topic/p " xtrc="p:1;8:16" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">The SmartBank Release Notes provide information about the features, improvements, and
+                changes included in the SmartBank digital banking application.</p>
+            <p class="- topic/p " xtrc="p:2;10:16" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">This document describes the initial sample release of SmartBank.
+            </p>
+        </section>
+        <section class="- topic/section " id="section_ocy_y4p_clc" xtrc="section:2;13:43" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+            <title class="- topic/title " xtrc="title:3;14:20" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">2. Release Information</title>
+            <p class="- topic/p " xtrc="p:3;15:16" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+                <ul class="- topic/ul " id="ul_dpd_cpp_clc" xtrc="ul:1;16:41" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+                    <li class="- topic/li " xtrc="li:1;17:25" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+                        <p class="- topic/p " xtrc="p:4;18:28" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Product Name: SmartBank Digital Banking Application</p>
+                    </li>
+                    <li class="- topic/li " xtrc="li:2;20:25" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+                        <p class="- topic/p " xtrc="p:5;21:28" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Version: 1.0</p>
+                    </li>
+                    <li class="- topic/li " xtrc="li:3;23:25" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+                        <p class="- topic/p " xtrc="p:6;24:28" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Release Type: Initial Release</p>
+                    </li>
+                    <li class="- topic/li " xtrc="li:4;26:25" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+                        <p class="- topic/p " xtrc="p:7;27:28" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Release Date: 03 November 2026</p>
+                    </li>
+                    <li class="- topic/li " xtrc="li:5;29:25" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+                        <p class="- topic/p " xtrc="p:8;30:28" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Product Category: Digital Banking Application
+                        </p>
+                    </li>
+                </ul>
+            </p>
+        </section>
+        <section class="- topic/section " id="section_wvj_dpp_clc" xtrc="section:3;36:43" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+            <title class="- topic/title " xtrc="title:4;37:20" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">3. New Customer Features</title>
+            <p class="- topic/p " xtrc="p:9;38:16" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">The initial release includes the following customer features:</p>
+            <ul class="- topic/ul " id="ul_igd_3pp_clc" xtrc="ul:2;39:37" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+                <li class="- topic/li " xtrc="li:6;40:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Customer Registration: Allows new users to create an account.</li>
+                <li class="- topic/li " xtrc="li:7;41:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Customer Login: Allows registered users to access the application.</li>
+                <li class="- topic/li " xtrc="li:8;42:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Dashboard: Displays account information and available services.</li>
+                <li class="- topic/li " xtrc="li:9;43:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Balance Enquiry: Allows users to view their account balance.</li>
+                <li class="- topic/li " xtrc="li:10;44:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Fund Transfer: Provides an option to transfer money.</li>
+                <li class="- topic/li " xtrc="li:11;45:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Transaction History: Displays previous transactions.</li>
+                <li class="- topic/li " xtrc="li:12;46:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Password Reset: Allows users to reset forgotten passwords.</li>
+                <li class="- topic/li " xtrc="li:13;47:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Notifications: Displays important account-related notifications.
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="section_nmr_lpp_clc" xtrc="section:4;51:43" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+            <title class="- topic/title " xtrc="title:5;52:20" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">4. Administrator Features</title>
+            <p class="- topic/p " xtrc="p:10;53:16" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">  The application includes the following administrator features:<ul class="- topic/ul " id="ul_ep4_qpp_clc" xtrc="ul:3;54:41" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+                    <li class="- topic/li " xtrc="li:14;55:25" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Customer Management: Allows administrators to manage customer details.</li>
+                    <li class="- topic/li " xtrc="li:15;56:25" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Account Management: Helps administrators manage account information.</li>
+                    <li class="- topic/li " xtrc="li:16;57:25" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Transaction Monitoring: Allows administrators to monitor transactions.</li>
+                    <li class="- topic/li " xtrc="li:17;58:25" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">User Access Management: Helps control user access permissions.</li>
+                    <li class="- topic/li " xtrc="li:18;59:25" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Notification Management: Allows administrators to manage notifications.
+                    </li>
+                </ul></p>
+        </section>
+        <section class="- topic/section " id="section_hgx_spp_clc" xtrc="section:5;63:43" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+            <title class="- topic/title " xtrc="title:6;64:20" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">5. API Support</title>
+            <p class="- topic/p " xtrc="p:11;65:16" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">The proposed API documentation covers the following services:</p>
+            <ul class="- topic/ul " id="ul_pzq_wpp_clc" xtrc="ul:4;66:37" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+                <li class="- topic/li " xtrc="li:19;67:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Customer Registration API</li>
+                <li class="- topic/li " xtrc="li:20;68:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Customer Login API</li>
+                <li class="- topic/li " xtrc="li:21;69:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Account Balance API</li>
+                <li class="- topic/li " xtrc="li:22;70:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Fund Transfer API</li>
+                <li class="- topic/li " xtrc="li:23;71:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Transaction History API</li>
+                <li class="- topic/li " xtrc="li:24;72:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Password Reset API</li>
+                <li class="- topic/li " xtrc="li:25;73:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Notification API
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="section_pt5_1qp_clc" xtrc="section:6;77:43" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+            <title class="- topic/title " xtrc="title:7;78:20" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">6. Security Improvements</title>
+            <p class="- topic/p " xtrc="p:12;79:16" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">The initial release documentation includes the following security guidelines:</p>
+            <ul class="- topic/ul " id="ul_fw3_bqp_clc" xtrc="ul:5;80:37" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+                <li class="- topic/li " xtrc="li:26;81:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Use secure HTTPS communication.</li>
+                <li class="- topic/li " xtrc="li:27;82:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Protect user accounts through authentication.</li>
+                <li class="- topic/li " xtrc="li:28;83:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Follow strong password guidelines.</li>
+                <li class="- topic/li " xtrc="li:29;84:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Restrict administrator access based on permissions.</li>
+                <li class="- topic/li " xtrc="li:30;85:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Protect sensitive customer information.</li>
+                <li class="- topic/li " xtrc="li:31;86:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Use proper error handling for API requests.
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="section_jsv_2qp_clc" xtrc="section:7;90:43" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+            <title class="- topic/title " xtrc="title:8;91:20" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">7. Known Limitations</title>
+            <p class="- topic/p " xtrc="p:13;92:16" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">The following limitations apply to this sample project:</p>
+            <ul class="- topic/ul " id="ul_c1j_fqp_clc" xtrc="ul:6;93:37" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+                <li class="- topic/li " xtrc="li:32;94:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">SmartBank is a fictional application created for documentation practice.</li>
+                <li class="- topic/li " xtrc="li:33;95:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Integration with real banking systems is not included.</li>
+                <li class="- topic/li " xtrc="li:34;96:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Actual money transfers are not performed.</li>
+                <li class="- topic/li " xtrc="li:35;97:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Real customer account information is not available.</li>
+                <li class="- topic/li " xtrc="li:36;98:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">API endpoints are proposed examples and are not connected to a live
+                    service.</li>
+                <li class="- topic/li " xtrc="li:37;100:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Actual mobile application availability has not been verified.
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="section_vpw_hqp_clc" xtrc="section:8;104:43" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+            <title class="- topic/title " xtrc="title:9;105:20" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">8. System Requirements</title>
+            <p class="- topic/p " xtrc="p:14;106:16" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">The proposed application requirements are:</p>
+            <ul class="- topic/ul " id="ul_qrg_3qp_clc" xtrc="ul:7;107:37" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+                <li class="- topic/li " xtrc="li:38;108:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Operating System: Windows 10 or later, Android, or iOS.</li>
+                <li class="- topic/li " xtrc="li:39;109:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Browser: Google Chrome, Microsoft Edge, or Mozilla Firefox.</li>
+                <li class="- topic/li " xtrc="li:40;110:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Internet Connection: Required to access online services.</li>
+                <li class="- topic/li " xtrc="li:41;111:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Device: Desktop, laptop, tablet, or smartphone.
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="section_dcq_kqp_clc" xtrc="section:9;115:43" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+            <title class="- topic/title " xtrc="title:10;116:20" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">9. Future Improvements</title>
+            <p class="- topic/p " xtrc="p:15;117:16" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">The following features may be considered for future releases:</p>
+            <ul class="- topic/ul " id="ul_ob1_lqp_clc" xtrc="ul:8;118:37" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+                <li class="- topic/li " xtrc="li:42;119:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Biometric login support.</li>
+                <li class="- topic/li " xtrc="li:43;120:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Improved notification services.</li>
+                <li class="- topic/li " xtrc="li:44;121:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Additional account management features.</li>
+                <li class="- topic/li " xtrc="li:45;122:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Enhanced transaction security.</li>
+                <li class="- topic/li " xtrc="li:46;123:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Improved application performance.</li>
+                <li class="- topic/li " xtrc="li:47;124:21" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">Additional reporting features for administrators.
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="section_g4p_4qp_clc" xtrc="section:10;128:43" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+            <title class="- topic/title " xtrc="title:11;129:20" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">10. Conclusion</title>
+            <p class="- topic/p " xtrc="p:16;130:16" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">SmartBank Version 1.0 introduces the main features required for a digital banking
+                application.</p>
+            <p class="- topic/p " xtrc="p:17;132:16" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">These release notes provide an overview of the proposed features, security
+                guidelines, known limitations, and possible future improvements.</p>
+        </section>
+        <section class="- topic/section " id="section_wbn_zpp_clc" xtrc="section:11;135:43" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+            <p class="- topic/p " xtrc="p:18;136:16" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita"> </p>
+        </section>
+        <section class="- topic/section " id="section_zlr_lpp_clc" xtrc="section:12;138:43" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita">
+            <p class="- topic/p " xtrc="p:19;139:16" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_release_notes.dita"> </p>
+        </section>
+    </refbody>
+</reference>

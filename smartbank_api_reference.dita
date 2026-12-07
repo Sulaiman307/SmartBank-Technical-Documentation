@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="smartbank_api_reference">
+    <title>SmartBank API Reference</title>
+    <refbody>
+        <section id="section_ixf_yp4_clc">
+            <title><b>1. Introduction</b></title>
+            <p>The SmartBank API Reference describes the Application Programming Interfaces (APIs)
+                used by the proposed SmartBank digital banking application.</p>
+            <p>APIs allow different application modules to communicate and exchange information.
+                They support customer registration, login, account balance enquiry, fund transfers,
+                transaction history, and notifications.</p>
+            <p>This document explains the API endpoints, request methods, parameters, sample
+                requests, and responses.       </p>
+        </section>
+        <section id="section_u2h_1q4_clc">
+            <title><b>2. API Overview</b></title>
+            <p>The SmartBank application provides the following API services:<ul id="ul_pzy_2q4_clc">
+                    <li>
+                        <p>Customer Registration API</p>
+                    </li>
+                    <li>
+                        <p>Customer Login API</p>
+                    </li>
+                    <li>
+                        <p>Account Balance API</p>
+                    </li>
+                    <li>
+                        <p>Fund Transfer API</p>
+                    </li>
+                    <li>
+                        <p>Transaction History API</p>
+                    </li>
+                    <li>
+                        <p>Password Reset API</p>
+                    </li>
+                    <li>
+                        <p>Notification API</p>
+                    </li>
+                </ul>
+            </p>
+        </section>
+        <section id="section_dqn_jq4_clc">
+            <title><b>3. API Base URL</b></title>
+            <p>The base URL is the common address used to access the SmartBank APIs.</p>
+            <p><b>Base URL:</b></p>
+            <p><codeph>https://api.smartbank.example/v1</codeph></p>
+            <p>All API endpoints are added to this base URL.</p>
+        </section>
+        <section id="section_wpn_jq4_clc">
+            <p> </p>
+        </section>
+        <section id="section_dmc_nq4_clc">
+            <title><b>4. Authentication</b></title>
+            <p>Authentication verifies the identity of a customer before allowing access to
+                protected services.</p>
+            <p>SmartBank uses a bearer access token for authenticated API requests.</p>
+            <p><b>Authorization Header:</b></p>
+            <p>
+                <codeblock id="codeblock_dwy_4q4_clc">Authorization: Bearer &lt;access_token></codeblock>
+            </p>
+            <p>The customer must include a valid access token when accessing protected
+                endpoints.</p>
+        </section>
+        <section id="section_wlc_nq4_clc">
+            <p> </p>
+        </section>
+        <section id="section_wfy_rq4_clc">
+            <title><b>5. Customer Registration API</b></title>
+            <p><b>Purpose:</b> Creates a new customer account in SmartBank.</p>
+            <p><b>Endpoint:</b>
+                <codeph>/customers/register</codeph></p>
+            <p><b>HTTP Method:</b> POST</p>
+            <p><b>Request Parameters:</b></p>
+        </section>
+        <section id="section_lfy_rq4_clc">
+            <p>
+                <table frame="all" rowsep="1" colsep="1" id="table_b1c_vq4_clc">
+                    <title/>
+                    <tgroup cols="3">
+                        <colspec colname="c1" colnum="1" colwidth="1*"/>
+                        <colspec colname="c2" colnum="2" colwidth="1*"/>
+                        <colspec colname="c3" colnum="3" colwidth="1*"/>
+                        <thead>
+                            <row>
+                                <entry>Parameter</entry>
+                                <entry>Type</entry>
+                                <entry>Description</entry>
+                            </row>
+                        </thead>
+                        <tbody>
+                            <row>
+                                <entry>name</entry>
+                                <entry>String</entry>
+                                <entry>Customer's full name</entry>
+                            </row>
+                            <row>
+                                <entry>email</entry>
+                                <entry>String</entry>
+                                <entry>Customer's email address</entry>
+                            </row>
+                            <row>
+                                <entry>moble</entry>
+                                <entry>String</entry>
+                                <entry>Customer's mobile number</entry>
+                            </row>
+                            <row>
+                                <entry>username</entry>
+                                <entry>String</entry>
+                                <entry>Login username </entry>
+                            </row>
+                            <row>
+                                <entry>pasaword</entry>
+                                <entry>String</entry>
+                                <entry>Account password</entry>
+                            </row>
+                        </tbody>
+                    </tgroup>
+                </table>
+            </p>
+            <p><b>Sample Request:</b></p>
+            <p>Name: Rahul Kumar</p>
+            <p>Email: <xref href="mailto:rahul@example.com" format="html" scope="external"
+                    >rahul@example.com</xref></p>
+            <p>Mobile: 9876543210</p>
+            <p>Username: rahul123</p>
+            <p>Password: ExamplePassword123                                                                                                                                                              </p>
+            <p><b>Sample Success Response:</b></p>
+            <p>Status: success</p>
+            <p>Message: Customer registered successfully</p>
+            <p>Customer ID: CUST1001</p>
+            <p> </p>
+        </section>
+        <section id="section_tvp_bs4_clc">
+            <title><b>6. Customer Login API</b></title>
+            <p>Purpose: Authenticates a registered customer and provides an access token.</p>
+            <p>Endpoint: /customers/login</p>
+            <p>HTTP Method: POST</p>
+            <p>Request Parameters:</p>
+            <ul id="ul_z4t_ns4_clc">
+                <li>Username - Customer's Username</li>
+                <li>Password - Customer's Password
+                </li>
+            </ul>
+            <p><b>Sample Request:</b></p>
+            <p>Username: rahul123</p>
+            <p>Password: ExamplePassword123                                                                                                                                                              </p>
+            <p><b>Sample Success Response:</b></p>
+            <p>Status: success</p>
+            <p>Message: Login successful</p>
+            <p>Access Token: sample_access_token</p>
+            <p>Token Type: Bearer
+            </p>
+        </section>
+        <section id="section_yhm_ft4_clc">
+            <title><b>7. Account Balance API</b></title>
+            <p>Purpose: Retrieves the available balance of the authenticated customer's account.</p>
+            <p>Endpoint: /accounts/balance</p>
+            <p>HTTP Method: GET</p>
+            <p>Authentication: Required</p>
+            <p>Request Header:</p>
+            <p>Authorization: Bearer &lt;access_token></p>
+            <p>Sample Success Response:</p>
+            <p>Status: success</p>
+            <p>Account Number: 123456789012</p>
+            <p>Currency: INR</p>
+            <p>Available Balance: 25000.00</p>
+        </section>
+        <section id="section_phm_ft4_clc">
+            <p> </p>
+        </section>
+        <section id="section_akj_lt4_clc">
+            <title><b>8. Fund Transfer API</b></title>
+            <p>Purpose: Transfers money from the customer's account to another account.</p>
+            <p>Endpoint: /transactions/transfer</p>
+            <p>HTTP Method: POST</p>
+            <p>Authentication: Required</p>
+            <p>Request Parameters:</p>
+            <ul id="ul_kxl_4t4_clc">
+                <li>
+                    <p>Recipient Account - Recipient's account number.</p>
+                </li>
+                <li>
+                    <p>Amount – Amount to be transferred.</p>
+                </li>
+                <li>
+                    <p>Remarks – Description of the transfer.
+                    </p>
+                </li>
+            </ul>
+            <p>Sample Request:</p>
+            <p>Recipient Account: 987654321098</p>
+            <p>Amount: 1500.00</p>
+            <p>Remarks: Personal transfer</p>
+            <p>Sample Success Response:</p>
+            <p>Status: success</p>
+            <p>Message: Transfer completed successfully</p>
+            <p>Transaction ID: TXN10001</p>
+            <p>Amount: 1500.00</p>
+            <p>Currency: INR
+            </p>
+        </section>
+        <section id="section_c2x_g54_clc">
+            <title><b>9. Transaction History API</b></title>
+            <p>Purpose: Retrieves the transaction history of the authenticated customer.</p>
+            <p>Endpoint: /transactions/history</p>
+            <p>HTTP Method: GET</p>
+            <p>Authentication: Required</p>
+            <p>Optional Parameters:</p>
+            <ul id="ul_v4n_j54_clc">
+                <li>
+                    <p>From Date – Start date for transaction search.</p>
+                </li>
+                <li>
+                    <p>To Date – End date for transaction search.</p>
+                </li>
+                <li>
+                    <p>Page – Page number.</p>
+                </li>
+                <li>
+                    <p>Limit – Number of records per page.</p>
+                </li>
+            </ul>
+        </section>
+        <section id="section_vdx_g54_clc">
+            <p>Sample Request:</p>
+            <p>/transactions/history?page=1&amp;limit=10</p>
+            <p>Sample Success Response:</p>
+            <p>Status: success</p>
+            <p>Transaction Details:</p>
+            <p>Transaction ID: TXN10001</p>
+            <p>Type: Transfer</p>
+            <p>Amount: 1500.00</p>
+            <p>Currency: INR</p>
+            <p>Status: Completed</p>
+            <p>Date: 2026-11-03</p>
+            <p> </p>
+        </section>
+        <section id="section_jpl_r54_clc">
+            <title><b>10. Password Reset API</b></title>
+            <p>Purpose: Allows a customer to request password reset instructions.</p>
+            <p>Endpoint: /customers/forgot-password</p>
+            <p>HTTP Method: POST</p>
+            <p>Request Parameters:</p>
+            <ul id="ul_tzd_554_clc">
+                <li>
+                    <p>Email – Customer's registered email address.</p>
+                </li>
+            </ul>
+            <p>Sample Request:</p>
+            <p>Email: <xref href="mailto:rahul@example.com" format="html" scope="external"
+                    >rahul@example.com</xref></p>
+            <p>Sample Success Response:</p>
+            <p>Status: success</p>
+            <p>Message: If the account exists, password reset instructions will be sent.
+            </p>
+        </section>
+        <section id="section_ik2_w54_clc">
+            <title><b>11. Notification API</b></title>
+            <p>Purpose: Retrieves notifications for the authenticated customer.</p>
+            <p>Endpoint: /notifications</p>
+            <p>HTTP Method: GET</p>
+            <p>Authentication: Required</p>
+            <p>Sample Success Response:</p>
+            <p>Status: success</p>
+            <p>Notification Details:</p>
+            <p>Notification ID: NOT1001</p>
+            <p>Message: Your fund transfer was completed successfully.</p>
+            <p>Date: 2026-11-03</p>
+            <p>Read: No</p>
+        </section>
+        <section id="section_xj2_w54_clc">
+            <p> </p>
+        </section>
+        <section id="section_dhp_z54_clc">
+            <title><b>12. HTTP Status Codes</b></title>
+            <p>The SmartBank APIs use standard HTTP status codes to indicate the result of a
+                request.</p>
+            <ul id="ul_npx_2v4_clc">
+                <li>
+                    <p>200 – Request completed successfully.</p>
+                </li>
+                <li>
+                    <p>201 – Resource created successfully.</p>
+                </li>
+                <li>400  – Invalid request</li>
+                <li>401  – Authentication required or invalid</li>
+                <li>403  – Access denied</li>
+                <li>404  – Requested resource not found</li>
+                <li>500  – Internal server error</li>
+            </ul>
+        </section>
+        <section id="section_ugp_z54_clc">
+            <p> </p>
+        </section>
+        <section id="section_o5t_xv4_clc">
+            <title><b>13. Error Response</b></title>
+            <p>When an API request fails, the application returns an error response with a status
+                and message.</p>
+            <p>Sample Error Response:</p>
+            <p>Status: error</p>
+            <p>Message: Invalid request</p>
+            <p>Error Code: BAD_REQUEST</p>
+        </section>
+        <section id="section_d5t_xv4_clc">
+            <p> </p>
+        </section>
+        <section id="section_vnw_zv4_clc">
+            <title><b>14. API Security Guidelines</b></title>
+            <p>The following guidelines help protect API requests and customer information:</p>
+            <ul id="ul_yl5_cw4_clc">
+                <li>
+                    <p>Use HTTPS for API communication.</p>
+                </li>
+                <li>Validate all incoming request parameters.</li>
+                <li>Require authentication for protected endpoints.</li>
+                <li>Do not expose passwords or access tokens in error messages.</li>
+                <li>
+                    <p>Protect customer information from unauthorized access.</p>
+                </li>
+                <li>
+                    <p>Apply appropriate access permissions.</p>
+                </li>
+                <li>
+                    <p>Handle authentication failures securely.</p>
+                </li>
+            </ul>
+        </section>
+        <section id="section_inw_zv4_clc">
+            <p> </p>
+        </section>
+        <section id="section_kb4_kw4_clc">
+            <title><b>15. Conclusion</b></title>
+            <p>The SmartBank API Reference describes the proposed APIs used by the digital banking
+                application. It provides endpoint details, request methods, parameters, sample
+                requests, responses, and status codes.</p>
+            <p>This reference helps developers and technical teams understand how the different
+                SmartBank services communicate with each other.</p>
+        </section>
+        <section id="section_z14_kw4_clc">
+            <p> </p>
+        </section>
+    </refbody>
+</reference>

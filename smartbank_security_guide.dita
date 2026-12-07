@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="smartbank_security_guide">
+    <title>SmartBank Security Guide</title>
+    <refbody>
+        <section id="section_ujr_mmp_clc">
+            <title>1. Introduction</title>
+            <p>The SmartBank Security Guide explains the security practices used to protect customer
+                information, account details, and banking activities in the SmartBank digital
+                banking application.</p>
+            <p>It provides guidelines for customers and administrators to use the application safely
+                and protect sensitive information.                           </p>
+        </section>
+        <section id="section_sh3_4mp_clc">
+            <title>2. Purpose of This Guide</title>
+            <p>
+                <ul id="ul_wk1_rmp_clc">
+                    <li>
+                        <p>Explain important security practices.</p>
+                    </li>
+                    <li>
+                        <p>Protect customer information.</p>
+                    </li>
+                    <li>
+                        <p>Prevent unauthorized account access.</p>
+                    </li>
+                    <li>
+                        <p>Promote safe online banking activities.</p>
+                    </li>
+                    <li>
+                        <p>Help administrators maintain application security.
+                        </p>
+                    </li>
+                </ul>
+            </p>
+        </section>
+        <section id="section_dlf_tmp_clc">
+            <title>User Authentication</title>
+            <p>User authentication verifies the identity of customers before allowing access to
+                their accounts.</p>
+            <p>Security Guidelines:</p>
+            <ul id="ul_bhv_tmp_clc">
+                <li>Use a valid username and password.</li>
+                <li>Create a strong password.</li>
+                <li>Never share login credentials.</li>
+                <li>Log out after completing banking activities.</li>
+                <li>Avoid accessing accounts on untrusted devices.
+                </li>
+            </ul>
+        </section>
+        <section id="section_hnm_1np_clc">
+            <title>4. Password Security</title>
+            <p>Passwords help protect customer accounts from unauthorized access.</p>
+            <p>Security Guidelines:</p>
+            <ul id="ul_sh2_bnp_clc">
+                <li>Use a strong password containing letters, numbers, and special characters.</li>
+                <li>Avoid using personal information in passwords.</li>
+                <li>Do not share passwords with anyone.</li>
+                <li>Change passwords if suspicious activity is noticed.</li>
+                <li>Avoid using the same password across multiple accounts.
+                </li>
+            </ul>
+        </section>
+        <section id="section_lys_2np_clc">
+            <title>5. Data Protection</title>
+            <p>Data protection helps keep customer information safe from unauthorized access or
+                misuse.</p>
+            <p>Security Guidelines:</p>
+            <ul id="ul_x4c_fnp_clc">
+                <li>Protect personal and financial information.</li>
+                <li>Use secure communication methods.</li>
+                <li>Restrict access to confidential information.</li>
+                <li>Do not share customer details without authorization.</li>
+                <li>Store sensitive information securely.
+                </li>
+            </ul>
+        </section>
+        <section id="section_mgw_hnp_clc">
+            <title>6. Secure Communication</title>
+            <p>Secure communication protects information exchanged between the application and its
+                users.</p>
+            <p>Security Guidelines:</p>
+            <ul id="ul_ihg_3np_clc">
+                <li>Use HTTPS for secure communication.</li>
+                <li>Avoid using public Wi-Fi for sensitive banking activities.</li>
+                <li>Verify the application website address before logging in.</li>
+                <li>Do not open suspicious links.</li>
+                <li>Keep the browser updated.
+                </li>
+            </ul>
+        </section>
+        <section id="section_epq_knp_clc">
+            <title>7. Account Security</title>
+            <p>Account security helps protect customer accounts from unauthorized activities.</p>
+            <p>Security Guidelines:</p>
+            <ul id="ul_pjz_knp_clc">
+                <li>Monitor account activities regularly.</li>
+                <li>Check transaction details after making transfers.</li>
+                <li>Report suspicious transactions immediately.</li>
+                <li>Do not share account information with unknown persons.</li>
+                <li>Log out after using shared devices.
+                </li>
+            </ul>
+        </section>
+        <section id="section_exy_nnp_clc">
+            <title>8. Administrator Security</title>
+            <p>Administrators are responsible for maintaining the security of the SmartBank
+                application.</p>
+            <p>Security Guidelines:</p>
+            <ul id="ul_uzp_4np_clc">
+                <li>Use authorized administrator accounts.</li>
+                <li>Create strong administrator passwords.</li>
+                <li>Restrict access based on user roles.</li>
+                <li>Monitor application activities.</li>
+                <li>Review customer account information carefully.</li>
+                <li>Protect database credentials.</li>
+                <li>Remove access when it is no longer required.
+                </li>
+            </ul>
+        </section>
+        <section id="section_brj_rnp_clc">
+            <title>9. Transaction Security</title>
+            <p>Transaction security helps protect financial activities performed through
+                SmartBank.</p>
+            <p>Security Guidelines:</p>
+            <ul id="ul_el5_rnp_clc">
+                <li>Verify recipient account details before transferring money.</li>
+                <li>Check the transfer amount before confirmation.</li>
+                <li>Review transaction status after completing a transfer.</li>
+                <li>Never share transaction authentication codes.</li>
+                <li>Report unknown transactions immediately.
+                </li>
+            </ul>
+        </section>
+        <section id="section_dxz_5np_clc">
+            <title>10. Common Security Threats</title>
+            <p>Users and administrators should be aware of common online security threats.</p>
+            <ul id="ul_c3k_vnp_clc">
+                <li>Phishing:Fraudulent messages or websites designed to steal personal
+                    information.</li>
+                <li>Malware:Malicious software that can damage devices or access information.</li>
+                <li>Unauthorized Access:Accessing an account without permission.</li>
+                <li>Password Theft:Stealing login credentials to access an account.</li>
+                <li>Data Breach:Unauthorized access to confidential information.
+                </li>
+            </ul>
+        </section>
+        <section id="section_n1b_2np_clc">
+            <title>11. Security Best Practices</title>
+            <ol>
+                <li>
+                    <p>Use strong and unique passwords.</p>
+                </li>
+                <li>
+                    <p>Keep devices and browsers updated.</p>
+                </li>
+                <li>
+                    <p>Avoid clicking suspicious links.</p>
+                </li>
+                <li>
+                    <p>Never share passwords or access tokens.</p>
+                </li>
+                <li>
+                    <p>Use secure internet connections.</p>
+                </li>
+                <li>
+                    <p>Monitor account activities regularly.</p>
+                </li>
+                <li>
+                    <p>Report security problems immediately.</p>
+                </li>
+                <li>
+                    <p>Log out after completing banking activities.
+                    </p>
+                </li>
+            </ol>
+        </section>
+        <section id="section_e3t_c4p_clc">
+            <title>12. Reporting Security Issues</title>
+            <p>Customers and administrators should report security problems as soon as they are
+                identified.</p>
+            <p>Report the following activities:</p>
+            <ul id="ul_hnl_d4p_clc">
+                <li>Unknown account access.</li>
+                <li>Suspicious transactions.</li>
+                <li>Unexpected password changes.</li>
+                <li>Unauthorized account activities.</li>
+                <li>Suspicious emails or messages.</li>
+            </ul>
+            <p>When reporting a security issue:</p>
+            <ul id="ul_kdw_24p_clc">
+                <li>Describe the problem clearly.</li>
+                <li>Mention the approximate time of the incident.</li>
+                <li>Provide relevant transaction reference details.</li>
+                <li>Do not share passwords or access tokens.
+                </li>
+            </ul>
+        </section>
+        <section id="section_zf1_h4p_clc">
+            <title>13. Security Maintenance</title>
+            <p>Regular security maintenance helps protect the application and its information.</p>
+            <ul id="ul_fbk_h4p_clc">
+                <li>Review user access permissions.</li>
+                <li>Update application software regularly.</li>
+                <li>Monitor system activities.</li>
+                <li>Review security settings.</li>
+                <li>Protect database access credentials.</li>
+                <li>Check for unusual application activities.
+                </li>
+            </ul>
+        </section>
+        <section id="section_vwm_k4p_clc">
+            <title>14. Conclusion</title>
+            <p>The SmartBank Security Guide explains important practices for protecting customer
+                information, account access, and banking activities.</p>
+            <p>Following these guidelines helps customers and administrators use the SmartBank
+                application more safely and responsibly.</p>
+        </section>
+        <section id="section_ncf_xmp_clc">
+            <title> </title>
+        </section>
+        <section id="section_rh3_4mp_clc">
+            <p> </p>
+            <p> </p>
+        </section>
+    </refbody>
+</reference>

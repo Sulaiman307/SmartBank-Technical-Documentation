@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="smartbank_troubleshooting_guide">
+    <title>SmartBank Troubleshooting Guide</title>
+    <refbody>
+        <section id="section_jxw_jx4_clc">
+            <title><b>1. Introduction</b></title>
+            <p>The SmartBank Troubleshooting Guide helps customers and administrators identify and
+                resolve common problems while using the SmartBank digital banking application.</p>
+            <p>It provides possible causes and suggested solutions to help users resolve issues
+                quickly and continue using the application.                   </p>
+        </section>
+        <section id="section_gcy_mx4_clc">
+            <title><b>2. Purpose of This Guide</b></title>
+            <ul id="ul_rgk_yx4_clc">
+                <li>Identify common application problems.</li>
+                <li>Explain possible causes of errors.</li>
+                <li>Provide simple troubleshooting steps.</li>
+                <li>Help users resolve basic technical issues.
+                </li>
+            </ul>
+        </section>
+        <section id="section_w22_2y4_clc">
+            <title><b>3. Login Problems</b></title>
+            <p><b>Problem:</b> Unable to log in to SmartBank.</p>
+            <p><b>Possible Causes:</b></p>
+            <p>
+                <ul id="ul_mqk_dz4_clc">
+                    <li>Incorrect username.</li>
+                    <li>Incorrect password.</li>
+                    <li>Internet connection problems.</li>
+                    <li>Account temporarily locked.
+                    </li>
+                </ul>
+            </p>
+            <p><b>Suggested Solutions:</b></p>
+            <p>
+                <ul id="ul_nqk_dz4_clc">
+                    <li>Check the username and password.</li>
+                    <li>Make sure the internet connection is working.</li>
+                    <li>Use the Forgot Password option to reset the password.</li>
+                    <li>Contact customer support if the problem continues.
+                    </li>
+                </ul>
+            </p>
+        </section>
+        <section id="section_nrk_dz4_clc">
+            <title><b>4. Registration Problems</b></title>
+            <p><b>Problem:</b> Unable to create a new customer account.</p>
+            <p><b>Possible Causes:</b></p>
+            <ul id="ul_ssy_hz4_clc">
+                <li>Missing required information.</li>
+                <li>Invalid email address.</li>
+                <li>Incorrect mobile number.</li>
+                <li>Username already registered
+                </li>
+            </ul>
+            <p><b>Suggested Solutions:</b></p>
+            <ul id="ul_k4b_nz4_clc">
+                <li>
+                    <p>Complete all required fields.</p>
+                </li>
+                <li>
+                    <p>Enter a valid email address.</p>
+                </li>
+                <li>
+                    <p>Check the mobile number.</p>
+                </li>
+                <li>
+                    <p>Try a different username if the selected username is already registered.
+                    </p>
+                </li>
+            </ul>
+        </section>
+        <section id="section_nm4_4z4_clc">
+            <title><b>5. Dashboard Not Loading</b></title>
+            <p><b>Problem:</b> The SmartBank dashboard does not load properly.</p>
+            <p><b>Possible Causes:</b></p>
+            <ul id="ul_nv4_tz4_clc">
+                <li>Slow internet connection.</li>
+                <li>Browser problems.</li>
+                <li>Temporary application issue.</li>
+                <li>Server unavailable.</li>
+            </ul>
+            <p><b>Suggested Solutions:</b></p>
+            <ul id="ul_if5_wz4_clc">
+                <li>
+                    <p>Check the internet connection.</p>
+                </li>
+                <li>
+                    <p>Refresh the application page.</p>
+                </li>
+                <li>
+                    <p>Clear the browser cache.</p>
+                </li>
+                <li>
+                    <p>Try using an updated browser.</p>
+                </li>
+                <li>
+                    <p>Contact technical support if the problem continues.
+                    </p>
+                </li>
+            </ul>
+        </section>
+        <section id="section_yv1_yz4_clc">
+            <title><b>6. Account Balance Not Displaying</b></title>
+            <p><b>Problem:</b> The account balance is not displayed.</p>
+            <p><b>Possible Causes:</b></p>
+            <ul id="ul_x24_s1p_clc">
+                <li>Temporary connection problem.</li>
+                <li>Account information not loading.</li>
+                <li>Session expired.</li>
+                <li>Server communication error.</li>
+            </ul>
+            <p><b>Suggested Solutions:</b></p>
+            <ul id="ul_myx_51p_clc">
+                <li>
+                    <p>Log in again to SmartBank.</p>
+                </li>
+                <li>
+                    <p>Check the internet connection.</p>
+                </li>
+                <li>
+                    <p>Open the Balance Enquiry section again.</p>
+                </li>
+                <li>
+                    <p>Contact customer support if the balance is still unavailable.
+                    </p>
+                </li>
+            </ul>
+        </section>
+        <section id="section_flg_w1p_clc">
+            <title><b>7. Fund Transfer Problems</b>
+            </title>
+            <p><b>Problem:</b> Unable to complete a fund transfer.</p>
+            <p><b>Possible Causes:</b></p>
+            <ul id="ul_zhf_xhp_clc">
+                <li>Incorrect recipient account number.</li>
+                <li>Invalid transfer amount.</li>
+                <li>Insufficient account balance.</li>
+                <li>Network interruption.</li>
+                <li>Transaction rejected by the system.</li>
+            </ul>
+            <p><b>Suggested Solutions:</b></p>
+            <ul id="ul_sbx_zhp_clc">
+                <li>
+                    <p>Verify the recipient account number.</p>
+                </li>
+                <li>
+                    <p>Check the transfer amount.</p>
+                </li>
+                <li>
+                    <p>Ensure sufficient available balance.</p>
+                </li>
+                <li>
+                    <p>Check the transaction status before attempting another transfer.</p>
+                </li>
+                <li>
+                    <p>Contact customer support if the issue continues.</p>
+                </li>
+            </ul>
+            <p> </p>
+        </section>
+        <section id="section_o4h_b3p_clc">
+            <title><b>8. Transaction History Not Displaying</b></title>
+            <p><b>Problem:</b> Transaction details are not displayed.</p>
+            <p><b>Possible Causes:</b></p>
+            <ul id="ul_e2t_23p_clc">
+                <li>Incorrect date filter.</li>
+                <li>Temporary application issue.</li>
+                <li>Internet connection problem.</li>
+                <li>Transaction information not available.</li>
+            </ul>
+            <p><b>Suggested Solutions:</b></p>
+            <ul id="ul_ald_h3p_clc">
+                <li>
+                    <p>Check the selected date range.</p>
+                </li>
+                <li>
+                    <p>Refresh the Transaction History page.</p>
+                </li>
+                <li>
+                    <p>Check the internet connection.</p>
+                </li>
+                <li>
+                    <p>Log in again and retry.
+                    </p>
+                </li>
+            </ul>
+        </section>
+        <section id="section_zt2_33p_clc">
+            <title><b>9. Password Reset Problems</b></title>
+            <p><b>Problem:</b> Password reset instructions are not received.</p>
+            <p><b>Possible Causes:</b></p>
+            <ul id="ul_tdv_l3p_clc">
+                <li>Incorrect registered email address.</li>
+                <li>Email delivery delay.</li>
+                <li>Message available in the spam folder.</li>
+                <li>Temporary email service issue.</li>
+            </ul>
+            <p><b>Suggested Solutions:</b></p>
+            <ul id="ul_ys5_n3p_clc">
+                <li>
+                    <p>Verify the registered email address.</p>
+                </li>
+                <li>
+                    <p>Check the spam or junk folder.</p>
+                </li>
+                <li>
+                    <p>Wait a few minutes and try again.</p>
+                </li>
+                <li>
+                    <p>Contact customer support if the instructions are not received.
+                    </p>
+                </li>
+            </ul>
+        </section>
+        <section id="section_n3q_43p_clc">
+            <title><b>10. Notification Problems</b></title>
+            <p><b>Problem:</b> SmartBank notifications are not displayed.</p>
+            <p><b>Possible Causes:</b></p>
+            <ul id="ul_dfg_t3p_clc">
+                <li>Notifications are disabled.</li>
+                <li>Internet connection problem.</li>
+                <li>Application notification settings are incorrect.</li>
+                <li>Temporary service issue.</li>
+            </ul>
+            <p><b>Suggested Solutions:</b></p>
+            <ul id="ul_zpp_v3p_clc">
+                <li>
+                    <p>Check the notification settings.</p>
+                </li>
+                <li>
+                    <p>Enable notifications if they are disabled.</p>
+                </li>
+                <li>
+                    <p>Check the internet connection.</p>
+                </li>
+                <li>
+                    <p>Refresh the notification section.
+                    </p>
+                </li>
+            </ul>
+        </section>
+        <section id="section_zk3_x3p_clc">
+            <title><b>11. Application Performance Problems</b></title>
+            <p><b>Problem:</b> SmartBank is running slowly.</p>
+            <p><b>Possible Causes:</b></p>
+            <ul id="ul_c41_fjp_clc">
+                <li>Slow internet connection.</li>
+                <li>Outdated browser.</li>
+                <li>Low device storage.</li>
+                <li>Too many applications running.</li>
+                <li>Temporary server issue.</li>
+            </ul>
+            <p><b>Suggested Solutions:</b></p>
+            <ul id="ul_rqm_3jp_clc">
+                <li>
+                    <p>Check the internet connection.</p>
+                </li>
+                <li>
+                    <p>Close unnecessary applications.</p>
+                </li>
+                <li>
+                    <p>Free up device storage.</p>
+                </li>
+                <li>
+                    <p>Update the browser.</p>
+                </li>
+                <li>
+                    <p>Restart the application.
+                    </p>
+                </li>
+            </ul>
+        </section>
+        <section id="section_n3m_kjp_clc">
+            <title><b>12. General Troubleshooting Checklist</b></title>
+            <p>   Use the following checklist before contacting technical support.<ul
+                    id="ul_mc2_4jp_clc">
+                    <li>Check the internet connection.</li>
+                    <li>Verify the login credentials.</li>
+                    <li>Refresh the application.</li>
+                    <li>Use an updated browser.</li>
+                    <li>Clear the browser cache.</li>
+                    <li>Check the application status.</li>
+                    <li>Restart the application if necessary.</li>
+                    <li>Record the error message before reporting the problem.
+                    </li>
+                </ul></p>
+        </section>
+        <section id="section_y5x_qjp_clc">
+            <title><b>13. When to Contact Customer Support</b></title>
+            <p>Contact customer support when:</p>
+            <ul id="ul_jgn_glp_clc">
+                <li>Login problems continue after resetting the password.</li>
+                <li>Account information is incorrect.</li>
+                <li>A transaction status is unclear.</li>
+                <li>Fund transfer problems remain unresolved.</li>
+                <li>The application repeatedly displays errors.</li>
+                <li>You notice suspicious account activity.</li>
+            </ul>
+            <p>When contacting support, provide the error message, approximate time of the issue,
+                and relevant transaction reference number. Never share your password or access
+                token.</p>
+            <p> </p>
+        </section>
+        <section id="section_wpr_qlp_clc">
+            <title><b>14. Best Practices</b></title>
+            <p>Follow these practices to reduce common application problems:</p>
+            <ul id="ul_elx_tlp_clc">
+                <li>Always use a stable internet connection.</li>
+                <li>Keep the browser or application updated.</li>
+                <li>Enter correct account information.</li>
+                <li>Protect your login credentials.</li>
+                <li>Check transaction status before retrying payments.</li>
+                <li>Log out after completing banking activities.</li>
+                <li>Report suspicious activities immediately.</li>
+            </ul>
+            <p> </p>
+        </section>
+        <section id="section_byk_wlp_clc">
+            <title>15. Conclusion</title>
+            <p>The SmartBank Troubleshooting Guide provides solutions for common problems related to
+                login, registration, account balance, fund transfers, transaction history, password
+                resets, and notifications.</p>
+            <p>Following these troubleshooting steps helps customers and administrators identify
+                problems and use the SmartBank application more effectively.</p>
+        </section>
+    </refbody>
+</reference>

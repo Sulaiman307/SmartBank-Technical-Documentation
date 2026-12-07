@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic id="smartbank_digital_banking_application_product_overview">
+    <title>SmartBank Digital Banking Application - Product Overview</title>
+    <body>
+        <p><b/></p>
+        <section id="section_ufk_133_clc">
+            <title>1. Introduction</title>
+            <p>SmartBank is a fictional digital banking application designed to help customers
+                manage their banking activities online.</p>
+            <p>Customers can use SmartBank through a web or mobile application to check account
+                balances, transfer money, view transaction history, and manage their accounts.</p>
+            <p>This document provides an overview of the SmartBank application, its main features,
+                and its intended users.
+            </p>
+        </section>
+        <section id="section_oh5_bj3_clc">
+            <title>2. Product Purpose</title>
+            <p>SmartBank aims to provide customers with a simple and convenient way to perform basic
+                banking activities online. It reduces the need to visit a bank branch for routine
+                services and allows customers to access their banking information anytime.</p>
+            <p> </p>
+        </section>
+        <section id="section_ylw_lj3_clc">
+            <title>3. Target Audience</title>
+            <p>SmartBank is designed for the following users:</p>
+            <ol id="ol_pyy_rj3_clc">
+                <li><b>Customers:</b> People who want to manage their bank accounts, transfer money,
+                    and view transactions online.</li>
+                <li><b>Administrators:</b> Authorized staff who manage customer accounts, monitor
+                    transactions, and maintain application information.
+                </li>
+            </ol>
+        </section>
+        <section id="section_l5g_lk3_clc">
+            <title>4. Key Features</title>
+            <p>SmartBank provides the following main features:</p>
+            <ol id="ol_dwr_wk3_clc">
+                <li><b>User Registration:</b> Allows new customers to create an account.</li>
+                <li><b>User Login:</b> Allows registered customers to securely access the
+                    application.</li>
+                <li><b>Dashboard:</b> Displays account details and a summary of banking
+                    activities.</li>
+                <li><b>Balance Enquiry:</b> Allows customers to check their available account
+                    balance.</li>
+                <li><b>Fund Transfer:</b> Allows customers to transfer money between accounts.</li>
+                <li><b>Transaction History:</b> Displays previous banking transactions.</li>
+                <li><b>Password Reset:</b> Helps customers reset their forgotten password.</li>
+                <li><b>Notifications:</b> Provides updates about important banking activities.</li>
+            </ol>
+        </section>
+        <p> </p>
+        <section id="section_bzw_4l3_clc">
+            <title>Main Application Modules</title>
+            <p>SmartBank consists of the following main modules:</p>
+            <ol id="ol_yzq_sl3_clc">
+                <li><b>Customer Module:</b> Manages customer registration, login, and profile
+                    information.</li>
+                <li><b>Account Module:</b> Displays account details and balance information.</li>
+                <li><b>Transaction Module:</b> Handles fund transfers and transaction records.</li>
+                <li><b>Notification Module:</b> Sends important updates to customers.</li>
+                <li><b>Administration Module:</b> Allows administrators to manage customers and
+                    monitor application activities.
+                </li>
+            </ol>
+        </section>
+        <section id="section_tvj_fm3_clc">
+            <title>System Requirements</title>
+            <p>The SmartBank application requires the following:</p>
+            <p><b>Hardware Requirements</b></p>
+            <ul id="ul_w4f_mm3_clc">
+                <li>
+                    <p>Computer or smartphone.</p>
+                </li>
+                <li>
+                    <p>Internet connection.</p>
+                </li>
+                <li>
+                    <p>Minimum 4 GB RAM for a computer.</p>
+                </li>
+            </ul>
+            <p><b> Software Requirements </b></p>
+            <ul id="ul_hlg_rm3_clc">
+                <li>
+                    <p>Windows, Android, or iOS operating system.</p>
+                </li>
+                <li>
+                    <p>Updated web browser for web access.</p>
+                </li>
+                <li>
+                    <p>SmartBank mobile application for mobile access.</p>
+                </li>
+                <li>
+                    <p>Active internet connection.</p>
+                </li>
+            </ul>
+        </section>
+        <p> </p>
+        <section id="section_yy4_xm3_clc">
+            <title>Conclusion</title>
+            <p>SmartBank provides a convenient digital banking solution for customers. It brings
+                essential banking services together in one application and helps users manage their
+                banking activities easily. The application is designed to provide a simple and
+                user-friendly banking experience.</p>
+        </section>
+        <p> </p>
+    </body>
+</topic>

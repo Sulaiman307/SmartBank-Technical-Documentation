@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map>
+    <title>SmartBank Digital Banking Application</title>
+    <topicref href="smartbank_digital_banking_application_product_overview.dita"/>
+    <topicref href="smartbank_user_guide.dita"/>
+    <topicref href="smartbank_administrator_guide.dita"/>
+    <topicref href="smartbank_installation_and_configuration_guide.dita"/>
+    <topicref href="smartbank_api_reference.dita"/>
+    <topicref href="smartbank_troubleshooting_guide.dita"/>
+    <topicref href="smartbank_security_guide.dita"/>
+    <topicref href="smartbank_release_notes.dita"/>
+</map>

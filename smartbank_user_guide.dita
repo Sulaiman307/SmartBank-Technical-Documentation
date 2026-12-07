@@ -1,0 +1,369 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic id="smartbank_user_guide">
+    <title>SmartBank User Guide</title>
+    <body>
+        <section id="section_msx_343_clc">
+            <title>Introduction</title>
+            <p>The SmartBank User Guide explains how customers can use the SmartBank digital banking
+                application. It provides step-by-step instructions for accessing the application and
+                using its main features.</p>
+            <p>This guide covers registration, login, dashboard navigation, balance enquiry, fund
+                transfer, transaction history, and password reset.
+            </p>
+        </section>
+        <section id="section_n43_m43_clc">
+            <title>Purpose of This Guide</title>
+            <p>This guide helps customers understand how to use SmartBank easily. It provides clear
+                instructions for completing common banking activities and managing account
+                information.
+            </p>
+        </section>
+        <section id="section_g1s_s43_clc">
+            <title>Getting Started</title>
+            <p>Before using SmartBank, customers should have:</p>
+            <ul id="ul_i5z_543_clc">
+                <li>A registered SmartBank account.</li>
+                <li>
+                    <p>A valid username and password.</p>
+                </li>
+                <li>
+                    <p>A computer or smartphone.</p>
+                </li>
+                <li>
+                    <p>An active internet connection.</p>
+                </li>
+            </ul>
+        </section>
+        <section id="section_ozr_s43_clc">
+            <p>  Customers can access SmartBank through the official web application or mobile
+                application.
+                    <b>Note:</b> "To learn how to access SmartBank, refer to Section 5, How to Log
+                In."
+            </p>
+        </section>
+        <section id="section_osv_2p3_clc">
+            <title>How to Register</title>
+            <p>Follow these steps to create a SmartBank account:</p>
+            <ol id="ol_wzm_hp3_clc">
+                <li>
+                    <p>Open the SmartBank application.</p>
+                </li>
+                <li>
+                    <p>Click the Registerbutton.</p>
+                </li>
+                <li>
+                    <p>Enter your full name.</p>
+                </li>
+                <li>
+                    <p>Enter your email address and mobile number.</p>
+                </li>
+                <li>
+                    <p>Create a username and password.</p>
+                </li>
+                <li>
+                    <p>Review the information you entered.</p>
+                </li>
+                <li>
+                    <p>Click Submitto complete registration.</p>
+                </li>
+            </ol>
+        </section>
+        <section id="section_zrv_2p3_clc">
+            <p>  After successful registration, you can use your login credentials to access
+                SmartBank.
+                    <fig id="fig_o1b_nt3_clc">
+                    <title>    SmartBank Customer Registration Screen</title>
+                    <image placement="break"
+                        href="../../Pictures/Screenshots/Screenshot%202026-11-02%20163840.png"
+                        width="600" id="image_p1b_nt3_clc">
+                        <alt> Figure 1: SmartBank login page with username and password
+                            fields.</alt>
+                    </image>
+                </fig>
+            </p>
+        </section>
+        <section id="section_djc_qp3_clc">
+            <title>How to Login</title>
+            <p>Follow these steps to log in to SmartBank:</p>
+            <ol id="ol_shm_sp3_clc">
+                <li>
+                    <p>Open the SmartBank application.</p>
+                </li>
+                <li>
+                    <p>Click the Loginbutton.</p>
+                </li>
+                <li>
+                    <p>Enter your registered username.</p>
+                </li>
+                <li>
+                    <p>Enter your password.</p>
+                </li>
+                <li>
+                    <p>Click Login.</p>
+                </li>
+                <li>
+                    <p>After successful authentication, the SmartBank dashboard will appear.</p>
+                </li>
+            </ol>
+        </section>
+        <section id="section_k52_dp3_clc">
+            <p>
+                <fig id="fig_wkx_rt3_clc">
+                    <title>     SmartBank Customer Login Screen</title>
+                    <image placement="break"
+                        href="../../Pictures/Screenshots/Screenshot%202026-11-02%20163213.png"
+                        width="600" id="image_xkx_rt3_clc"/>
+                    <image placement="break" width="600" id="image_lyr_vx3_clc">
+                        <alt>Figure 3: SmartBank login screen for registered customers.</alt>
+                    </image>
+                </fig>
+            </p>
+        </section>
+        <section id="section_fq5_wp3_clc">
+            <title>How to View the Dashboard</title>
+            <p>After logging in, customers can access the SmartBank dashboard.</p>
+            <p>The dashboard displays the following information:</p>
+            <ul id="ul_lvj_zp3_clc">
+                <li>
+                    <p>Customer name.</p>
+                </li>
+                <li>
+                    <p>Account number.</p>
+                </li>
+                <li>
+                    <p>Available account balance.</p>
+                </li>
+                <li>
+                    <p>Recent transactions.</p>
+                </li>
+                <li>
+                    <p>Quick access to banking services.</p>
+                </li>
+            </ul>
+        </section>
+        <section id="section_qp5_wp3_clc">
+            <p>  Customers can use the dashboard to navigate to different sections of the
+                application.
+                    <fig id="fig_ryg_153_clc">
+                    <title>   SmartBank Customer Dashboard</title>
+                    <image placement="break"
+                        href="../../Pictures/Screenshots/Screenshot%202026-11-02%20164254.png"
+                        width="600" id="image_syg_153_clc"/>
+                    <image placement="break" id="image_k5m_dy3_clc">
+                        <alt>Figure 4: SmartBank dashboard displaying account overview and banking
+                            services.</alt>
+                    </image>
+                </fig></p>
+        </section>
+        <section id="section_mcw_2q3_clc">
+            <title>How to Check Account Balance</title>
+            <p>Follow these steps to check your account balance:</p>
+            <p>
+                <ol id="ol_irb_jq3_clc">
+                    <li>
+                        <p>Log in to the SmartBank application.</p>
+                    </li>
+                    <li>
+                        <p>Open the dashboard.</p>
+                    </li>
+                    <li>
+                        <p>Select Balance Enquiry.</p>
+                    </li>
+                    <li>
+                        <p>View your available account balance.</p>
+                    </li>
+                    <li>
+                        <p>Return to the dashboard when finished.</p>
+                    </li>
+                </ol>
+            </p>
+        </section>
+        <section id="section_vbw_2q3_clc">
+            <p>
+                <fig id="fig_yvc_253_clc">
+                    <title>  SmartBank Account Balance Screen</title>
+                    <image placement="break"
+                        href="../../Pictures/Screenshots/Screenshot%202026-11-02%20164310.png"
+                        width="600" id="image_zvc_253_clc"/>
+                    <image placement="break" scale="100" id="image_jfy_gy3_clc">
+                        <alt>Figure 5: SmartBank account balance and account details.</alt>
+                    </image>
+                </fig>
+            </p>
+        </section>
+        <section id="section_tld_mq3_clc">
+            <title>How to Transfer Money</title>
+            <p>Follow these steps to transfer money using SmartBank:</p>
+            <p>
+                <ol>
+                    <li>
+                        <p>Log in to the SmartBank application.</p>
+                    </li>
+                    <li>
+                        <p>Open the dashboard.</p>
+                    </li>
+                    <li>
+                        <p>Select Fund Transfer.</p>
+                    </li>
+                    <li>
+                        <p>Enter the recipient's account number.</p>
+                    </li>
+                    <li>
+                        <p>Enter the transfer amount.</p>
+                    </li>
+                    <li>
+                        <p>Review the recipient details and amount.</p>
+                    </li>
+                    <li>
+                        <p>Click Confirm Transfer.</p>
+                    </li>
+                    <li>
+                        <p>After successful transfer, a confirmation message will appear.</p>
+                    </li>
+                </ol>
+            </p>
+        </section>
+        <section id="section_yn3_m43_clc">
+            <p>
+                <fig id="fig_frn_n53_clc">
+                    <title>      SmartBank Fund Transfer Screen</title>
+                    <image placement="break"
+                        href="../../Pictures/Screenshots/Screenshot%202026-11-02%20164659.png"
+                        width="600" id="image_grn_n53_clc"/>
+                    <image placement="break" scale="100" id="image_z4m_3y3_clc">
+                        <alt>Figure 6: SmartBank fund transfer form.</alt>
+                    </image>
+                </fig>
+            </p>
+        </section>
+        <section id="section_qxs_vq3_clc">
+            <title>How to View Transaction History</title>
+            <p>Follow these steps to view previous transactions:</p>
+            <p>
+                <ol>
+                    <li>
+                        <p>Log in to the SmartBank application.</p>
+                    </li>
+                    <li>
+                        <p>Open the dashboard.</p>
+                    </li>
+                    <li>
+                        <p>Select Transaction History.</p>
+                    </li>
+                    <li>
+                        <p>View the list of previous transactions.</p>
+                    </li>
+                    <li>
+                        <p>Check the transaction date, amount, type, and status.</p>
+                    </li>
+                    <li>
+                        <p>Use the available filters to find a specific transaction, if required.
+                        </p>
+                    </li>
+                </ol>
+                <fig id="fig_qm2_w53_clc">
+                    <title>      SmartBank Transaction History Screen</title>
+                    <image placement="break"
+                        href="../../Pictures/Screenshots/Screenshot%202026-11-02%20164712.png"
+                        width="600" id="image_rm2_w53_clc"/>
+                </fig>
+            </p>
+        </section>
+        <section id="section_vvv_br3_clc">
+            <title>How to Reset Password</title>
+            <p>Follow these steps to reset your SmartBank password:</p>
+            <p>
+                <ol>
+                    <li>
+                        <p>Open the SmartBank login page.</p>
+                    </li>
+                    <li>
+                        <p>Click Forgot Password.</p>
+                    </li>
+                    <li>
+                        <p>Enter your registered email address.</p>
+                    </li>
+                    <li>
+                        <p>Click Submit.</p>
+                    </li>
+                    <li>
+                        <p>Follow the password reset instructions sent to your email.</p>
+                    </li>
+                    <li>
+                        <p>Create a new password.</p>
+                    </li>
+                    <li>
+                        <p>Log in using your new password.</p>
+                    </li>
+                </ol>
+            </p>
+        </section>
+        <p> </p>
+        <section id="section_fvv_br3_clc">
+            <p>
+                <fig id="fig_j3v_mv3_clc">
+                    <title>   SmartBank Forgot Password Screen</title>
+                    <image placement="break"
+                        href="../../Pictures/Screenshots/Screenshot%202026-11-02%20165228.png"
+                        width="600" id="image_k3v_mv3_clc"/>
+                </fig>
+            </p>
+        </section>
+        <fig id="fig_fqk_qv3_clc">
+            <title>    SmartBank New Password Screen</title>
+            <image placement="break"
+                href="../../Pictures/Screenshots/Screenshot%202026-11-02%20165241.png" width="600"
+                id="image_gqk_qv3_clc"/>
+        </fig>
+        <p><xref href="smartbank_troubleshooting_guide.dita">If you face any password reset
+                problems, refer to the SmartBank Troubleshooting Guide.</xref></p>
+        <section id="section_zfq_fr3_clc">
+            <title>Notification</title>
+            <p>SmartBank provides notifications to keep customers informed about important banking
+                activities.</p>
+            <p>Customers may receive notifications for:</p>
+            <p>
+                <ol>
+                    <li>
+                        <p>Successful fund transfers.</p>
+                    </li>
+                    <li>
+                        <p>Failed transactions.</p>
+                    </li>
+                    <li>
+                        <p>Account-related updates.</p>
+                    </li>
+                    <li>
+                        <p>Password changes.</p>
+                    </li>
+                    <li>
+                        <p>Important service announcements.</p>
+                    </li>
+                </ol>
+            </p>
+        </section>
+        <section id="section_afq_fr3_clc">
+            <p> Customers can view their notifications by selecting the Notifications option in the
+                application.                                                                                           </p>
+            <fig id="fig_zls_gcj_clc">
+                <title>     SmartBank Notifications Screen</title>
+                <image placement="break"
+                    href="../../Pictures/Screenshots/Screenshot%202026-11-02%20165313.png"
+                    width="600" id="image_ams_gcj_clc">
+                    <alt>Figure 10: SmartBank notifications displaying banking updates.</alt>
+                </image>
+            </fig>
+        </section>
+        <p> </p>
+        <section id="section_d1q_nr3_clc">
+            <title>Conclusion</title>
+            <p>The SmartBank application provides customers with easy access to essential banking
+                services. By following this guide, customers can perform common banking activities
+                and manage their accounts through the application.</p>
+        </section>
+        <section id="section_kzp_nr3_clc">
+            <p> </p>
+        </section>
+    </body>
+</topic>

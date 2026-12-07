@@ -1,0 +1,2153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type='text/css' href='file:/C:/Program%20Files/Oxygen%20XML%20Editor%2026/frameworks/dita/DITA-OT/plugins/com.oxygenxml.webhelp.responsive/oxygen-webhelp/app/topic-page-print.css'?>
+<?xml-stylesheet type='text/css' href='file:/C:/Program%20Files/Oxygen%20XML%20Editor%2026/frameworks/dita/DITA-OT/plugins/com.oxygenxml.pdf.css/css/print/p-dita.css'?>
+<?xml-stylesheet type='text/css' href='file:/C:/Program%20Files/Oxygen%20XML%20Editor%2026/frameworks/dita/DITA-OT/plugins/com.oxygenxml.editlink/pdf-css.css'?>
+<?xml-stylesheet type='text/css' href='file:/C:/Program%20Files/Oxygen%20XML%20Editor%2026/frameworks/dita/DITA-OT/plugins/com.oxygenxml.webhelp.responsive/templates/oxygen/oxygen-print.css'?>
+<?xml-stylesheet type='text/css' href='file:/C:/Program%20Files/Oxygen%20XML%20Editor%2026/frameworks/dita/DITA-OT/plugins/com.oxygenxml.webhelp.responsive/templates/oxygen/notes.css'?>
+<map xmlns:css2fo="http://www.oxygenxml.com/css2fo" xmlns:dita-ot="http://dita-ot.sourceforge.net/ns/201007/dita-ot" xmlns:ditaarch="http://dita.oasis-open.org/architecture/2005/" xmlns:nd="http://www.oxygenxml.com/css2fo/named-destinations" xmlns:opentopic="http://www.idiominc.com/opentopic" xmlns:opentopic-index="http://www.idiominc.com/opentopic/index" xmlns:oxy="http://www.oxygenxml.com/extensions/author" xmlns:xs="http://www.w3.org/2001/XMLSchema" cascade="merge" class="- map/map " ditaarch:DITAArchVersion="1.3" domains="(map mapgroup-d) (topic abbrev-d) (topic delay-d) a(props deliveryTarget) (map ditavalref-d) (map glossref-d) (topic hazard-d) (topic hi-d) (topic indexing-d) (topic markup-d) (topic pr-d) (topic relmgmt-d) (topic sw-d) (topic ui-d) (topic ut-d) (topic markup-d xml-d)" specializations="@props/deliveryTarget" xtrc="map:1;3:6" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/SmartBank.ditamap" xml:lang="en"><oxy:front-page class="- front-page/front-page "><oxy:front-page-title class="- front-page/front-page-title "><title xmlns:ot-placeholder="http://suite-sol.com/namespaces/ot-placeholder" class="- topic/title ">SmartBank Digital Banking Application</title></oxy:front-page-title></oxy:front-page><opentopic:map xmlns:ot-placeholder="http://suite-sol.com/namespaces/ot-placeholder" class="- toc/toc "><oxy:toc-title class="- toc/title " empty="true"/>
+    <title class="- topic/title ">SmartBank Digital Banking Application</title>
+    <topicref is-chapter="true" class="- map/topicref " href="#unique_1" type="topic"><topicmeta class="- map/topicmeta " data-topic-id="smartbank_digital_banking_application_product_overview"><resourceid appid="smartbank_digital_banking_application_product_overview" class="- topic/resourceid " oxy-source="topic"/><navtitle href="#unique_1" class="- topic/navtitle ">SmartBank Digital Banking Application - Product Overview</navtitle><?ditaot gentext?></topicmeta></topicref>
+    <topicref is-chapter="true" class="- map/topicref " href="#unique_2" type="topic"><topicmeta class="- map/topicmeta " data-topic-id="smartbank_user_guide"><resourceid appid="smartbank_user_guide" class="- topic/resourceid " oxy-source="topic"/><navtitle href="#unique_2" class="- topic/navtitle ">SmartBank User Guide</navtitle><?ditaot gentext?></topicmeta></topicref>
+    <topicref is-chapter="true" class="- map/topicref " href="#unique_4" type="topic"><topicmeta class="- map/topicmeta " data-topic-id="smartbank_administrator_guide"><resourceid appid="smartbank_administrator_guide" class="- topic/resourceid " oxy-source="topic"/><navtitle href="#unique_4" class="- topic/navtitle ">SmartBank Administrator Guide</navtitle><?ditaot gentext?></topicmeta></topicref>
+    <topicref is-chapter="true" class="- map/topicref " href="#unique_6" type="topic"><topicmeta class="- map/topicmeta " data-topic-id="smartbank_installation_and_configuration_guide"><resourceid appid="smartbank_installation_and_configuration_guide" class="- topic/resourceid " oxy-source="topic"/><navtitle href="#unique_6" class="- topic/navtitle ">SmartBank Installation and Configuration Guide</navtitle><?ditaot gentext?></topicmeta></topicref>
+    <topicref is-chapter="true" class="- map/topicref " href="#unique_7" type="reference"><topicmeta class="- map/topicmeta " data-topic-id="smartbank_api_reference"><resourceid appid="smartbank_api_reference" class="- topic/resourceid " oxy-source="topic"/><navtitle href="#unique_7" class="- topic/navtitle ">SmartBank API Reference</navtitle><?ditaot gentext?></topicmeta></topicref>
+    <topicref is-chapter="true" class="- map/topicref " href="#unique_3" type="reference"><topicmeta class="- map/topicmeta " data-topic-id="smartbank_troubleshooting_guide"><resourceid appid="smartbank_troubleshooting_guide" class="- topic/resourceid " oxy-source="topic"/><navtitle href="#unique_3" class="- topic/navtitle ">SmartBank Troubleshooting Guide</navtitle><?ditaot gentext?></topicmeta></topicref>
+    <topicref is-chapter="true" class="- map/topicref " href="#unique_5" type="reference"><topicmeta class="- map/topicmeta " data-topic-id="smartbank_security_guide"><resourceid appid="smartbank_security_guide" class="- topic/resourceid " oxy-source="topic"/><navtitle href="#unique_5" class="- topic/navtitle ">SmartBank Security Guide</navtitle><?ditaot gentext?></topicmeta></topicref>
+    <topicref is-chapter="true" class="- map/topicref " href="#unique_8" type="reference"><topicmeta class="- map/topicmeta " data-topic-id="smartbank_release_notes"><resourceid appid="smartbank_release_notes" class="- topic/resourceid " oxy-source="topic"/><navtitle href="#unique_8" class="- topic/navtitle ">SmartBank Release Notes</navtitle><?ditaot gentext?></topicmeta></topicref>
+</opentopic:map><topic break-before="true" is-chapter="true" class="- topic/topic " id="unique_1" topicrefclass="- map/topicref " nd:nd-id="smartbank_digital_banking_application_product_overview" oid="smartbank_digital_banking_application_product_overview" specializations="@props/deliveryTarget">
+    <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">SmartBank Digital Banking Application - Product Overview</ph></title>
+    <body class="- topic/body ">
+        <p class="- topic/p "><b class="+ topic/ph hi-d/b "/></p>
+        <section class="- topic/section " id="unique_1_Connect_42_section_ufk_133_clc" nd:nd-id="section_ufk_133_clc">
+            <title class="- topic/title ">1. Introduction</title>
+            <p class="- topic/p ">SmartBank is a fictional digital banking application designed to help customers
+                manage their banking activities online.</p>
+            <p class="- topic/p ">Customers can use SmartBank through a web or mobile application to check account
+                balances, transfer money, view transaction history, and manage their accounts.</p>
+            <p class="- topic/p ">This document provides an overview of the SmartBank application, its main features,
+                and its intended users.
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_1_Connect_42_section_oh5_bj3_clc" nd:nd-id="section_oh5_bj3_clc">
+            <title class="- topic/title ">2. Product Purpose</title>
+            <p class="- topic/p ">SmartBank aims to provide customers with a simple and convenient way to perform basic
+                banking activities online. It reduces the need to visit a bank branch for routine
+                services and allows customers to access their banking information anytime.</p>
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_1_Connect_42_section_ylw_lj3_clc" nd:nd-id="section_ylw_lj3_clc">
+            <title class="- topic/title ">3. Target Audience</title>
+            <p class="- topic/p ">SmartBank is designed for the following users:</p>
+            <ol class="- topic/ol " id="unique_1_Connect_42_ol_pyy_rj3_clc" nd:nd-id="ol_pyy_rj3_clc">
+                <li class="- topic/li "><b class="+ topic/ph hi-d/b ">Customers:</b> People who want to manage their bank accounts, transfer money,
+                    and view transactions online.</li>
+                <li class="- topic/li "><b class="+ topic/ph hi-d/b ">Administrators:</b> Authorized staff who manage customer accounts, monitor
+                    transactions, and maintain application information.
+                </li>
+            </ol>
+        </section>
+        <section class="- topic/section " id="unique_1_Connect_42_section_l5g_lk3_clc" nd:nd-id="section_l5g_lk3_clc">
+            <title class="- topic/title ">4. Key Features</title>
+            <p class="- topic/p ">SmartBank provides the following main features:</p>
+            <ol class="- topic/ol " id="unique_1_Connect_42_ol_dwr_wk3_clc" nd:nd-id="ol_dwr_wk3_clc">
+                <li class="- topic/li "><b class="+ topic/ph hi-d/b ">User Registration:</b> Allows new customers to create an account.</li>
+                <li class="- topic/li "><b class="+ topic/ph hi-d/b ">User Login:</b> Allows registered customers to securely access the
+                    application.</li>
+                <li class="- topic/li "><b class="+ topic/ph hi-d/b ">Dashboard:</b> Displays account details and a summary of banking
+                    activities.</li>
+                <li class="- topic/li "><b class="+ topic/ph hi-d/b ">Balance Enquiry:</b> Allows customers to check their available account
+                    balance.</li>
+                <li class="- topic/li "><b class="+ topic/ph hi-d/b ">Fund Transfer:</b> Allows customers to transfer money between accounts.</li>
+                <li class="- topic/li "><b class="+ topic/ph hi-d/b ">Transaction History:</b> Displays previous banking transactions.</li>
+                <li class="- topic/li "><b class="+ topic/ph hi-d/b ">Password Reset:</b> Helps customers reset their forgotten password.</li>
+                <li class="- topic/li "><b class="+ topic/ph hi-d/b ">Notifications:</b> Provides updates about important banking activities.</li>
+            </ol>
+        </section>
+        <p class="- topic/p "> </p>
+        <section class="- topic/section " id="unique_1_Connect_42_section_bzw_4l3_clc" nd:nd-id="section_bzw_4l3_clc">
+            <title class="- topic/title ">Main Application Modules</title>
+            <p class="- topic/p ">SmartBank consists of the following main modules:</p>
+            <ol class="- topic/ol " id="unique_1_Connect_42_ol_yzq_sl3_clc" nd:nd-id="ol_yzq_sl3_clc">
+                <li class="- topic/li "><b class="+ topic/ph hi-d/b ">Customer Module:</b> Manages customer registration, login, and profile
+                    information.</li>
+                <li class="- topic/li "><b class="+ topic/ph hi-d/b ">Account Module:</b> Displays account details and balance information.</li>
+                <li class="- topic/li "><b class="+ topic/ph hi-d/b ">Transaction Module:</b> Handles fund transfers and transaction records.</li>
+                <li class="- topic/li "><b class="+ topic/ph hi-d/b ">Notification Module:</b> Sends important updates to customers.</li>
+                <li class="- topic/li "><b class="+ topic/ph hi-d/b ">Administration Module:</b> Allows administrators to manage customers and
+                    monitor application activities.
+                </li>
+            </ol>
+        </section>
+        <section class="- topic/section " id="unique_1_Connect_42_section_tvj_fm3_clc" nd:nd-id="section_tvj_fm3_clc">
+            <title class="- topic/title ">System Requirements</title>
+            <p class="- topic/p ">The SmartBank application requires the following:</p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Hardware Requirements</b></p>
+            <ul class="- topic/ul " id="unique_1_Connect_42_ul_w4f_mm3_clc" nd:nd-id="ul_w4f_mm3_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Computer or smartphone.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Internet connection.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Minimum 4 GB RAM for a computer.</p>
+                </li>
+            </ul>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b "> Software Requirements </b></p>
+            <ul class="- topic/ul " id="unique_1_Connect_42_ul_hlg_rm3_clc" nd:nd-id="ul_hlg_rm3_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Windows, Android, or iOS operating system.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Updated web browser for web access.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">SmartBank mobile application for mobile access.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Active internet connection.</p>
+                </li>
+            </ul>
+        </section>
+        <p class="- topic/p "> </p>
+        <section class="- topic/section " id="unique_1_Connect_42_section_yy4_xm3_clc" nd:nd-id="section_yy4_xm3_clc">
+            <title class="- topic/title ">Conclusion</title>
+            <p class="- topic/p ">SmartBank provides a convenient digital banking solution for customers. It brings
+                essential banking services together in one application and helps users manage their
+                banking activities easily. The application is designed to provide a simple and
+                user-friendly banking experience.</p>
+        </section>
+        <p class="- topic/p "> </p>
+    </body>
+</topic><topic break-before="true" is-chapter="true" class="- topic/topic " id="unique_2" topicrefclass="- map/topicref " nd:nd-id="smartbank_user_guide" oid="smartbank_user_guide" specializations="@props/deliveryTarget">
+    <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">SmartBank User Guide</ph></title>
+    <body class="- topic/body ">
+        <section class="- topic/section " id="unique_2_Connect_42_section_msx_343_clc" nd:nd-id="section_msx_343_clc">
+            <title class="- topic/title ">Introduction</title>
+            <p class="- topic/p ">The SmartBank User Guide explains how customers can use the SmartBank digital banking
+                application. It provides step-by-step instructions for accessing the application and
+                using its main features.</p>
+            <p class="- topic/p ">This guide covers registration, login, dashboard navigation, balance enquiry, fund
+                transfer, transaction history, and password reset.
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_2_Connect_42_section_n43_m43_clc" nd:nd-id="section_n43_m43_clc">
+            <title class="- topic/title ">Purpose of This Guide</title>
+            <p class="- topic/p ">This guide helps customers understand how to use SmartBank easily. It provides clear
+                instructions for completing common banking activities and managing account
+                information.
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_2_Connect_42_section_g1s_s43_clc" nd:nd-id="section_g1s_s43_clc">
+            <title class="- topic/title ">Getting Started</title>
+            <p class="- topic/p ">Before using SmartBank, customers should have:</p>
+            <ul class="- topic/ul " id="unique_2_Connect_42_ul_i5z_543_clc" nd:nd-id="ul_i5z_543_clc">
+                <li class="- topic/li ">A registered SmartBank account.</li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">A valid username and password.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">A computer or smartphone.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">An active internet connection.</p>
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_2_Connect_42_section_ozr_s43_clc" nd:nd-id="section_ozr_s43_clc">
+            <p class="- topic/p ">  Customers can access SmartBank through the official web application or mobile
+                application.
+                    <b class="+ topic/ph hi-d/b ">Note:</b> "To learn how to access SmartBank, refer to Section 5, How to Log
+                In."
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_2_Connect_42_section_osv_2p3_clc" nd:nd-id="section_osv_2p3_clc">
+            <title class="- topic/title ">How to Register</title>
+            <p class="- topic/p ">Follow these steps to create a SmartBank account:</p>
+            <ol class="- topic/ol " id="unique_2_Connect_42_ol_wzm_hp3_clc" nd:nd-id="ol_wzm_hp3_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Open the SmartBank application.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Click the Registerbutton.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Enter your full name.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Enter your email address and mobile number.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Create a username and password.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Review the information you entered.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Click Submitto complete registration.</p>
+                </li>
+            </ol>
+        </section>
+        <section class="- topic/section " id="unique_2_Connect_42_section_zrv_2p3_clc" nd:nd-id="section_zrv_2p3_clc">
+            <p class="- topic/p ">  After successful registration, you can use your login credentials to access
+                SmartBank.
+                    <fig class="- topic/fig " id="unique_2_Connect_42_fig_o1b_nt3_clc" nd:nd-id="fig_o1b_nt3_clc"><title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">    SmartBank Customer Registration Screen</ph></title><image class="- topic/image " href="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Pictures/Screenshots/Screenshot%202026-11-02%20163840.png" id="unique_2_Connect_42_image_p1b_nt3_clc" nd:nd-id="image_p1b_nt3_clc" placement="break" width="600">
+                        <alt class="- topic/alt "> Figure 1: SmartBank login page with username and password
+                            fields.</alt>
+                    </image></fig>
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_2_Connect_42_section_djc_qp3_clc" nd:nd-id="section_djc_qp3_clc">
+            <title class="- topic/title ">How to Login</title>
+            <p class="- topic/p ">Follow these steps to log in to SmartBank:</p>
+            <ol class="- topic/ol " id="unique_2_Connect_42_ol_shm_sp3_clc" nd:nd-id="ol_shm_sp3_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Open the SmartBank application.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Click the Loginbutton.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Enter your registered username.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Enter your password.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Click Login.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">After successful authentication, the SmartBank dashboard will appear.</p>
+                </li>
+            </ol>
+        </section>
+        <section class="- topic/section " id="unique_2_Connect_42_section_k52_dp3_clc" nd:nd-id="section_k52_dp3_clc">
+            <p class="- topic/p ">
+                <fig class="- topic/fig " id="unique_2_Connect_42_fig_wkx_rt3_clc" nd:nd-id="fig_wkx_rt3_clc"><title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">     SmartBank Customer Login Screen</ph></title><image class="- topic/image " href="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Pictures/Screenshots/Screenshot%202026-11-02%20163213.png" id="unique_2_Connect_42_image_xkx_rt3_clc" nd:nd-id="image_xkx_rt3_clc" placement="break" width="600"/><image class="- topic/image " id="unique_2_Connect_42_image_lyr_vx3_clc" nd:nd-id="image_lyr_vx3_clc" placement="break" width="600">
+                        <alt class="- topic/alt ">Figure 3: SmartBank login screen for registered customers.</alt>
+                    </image></fig>
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_2_Connect_42_section_fq5_wp3_clc" nd:nd-id="section_fq5_wp3_clc">
+            <title class="- topic/title ">How to View the Dashboard</title>
+            <p class="- topic/p ">After logging in, customers can access the SmartBank dashboard.</p>
+            <p class="- topic/p ">The dashboard displays the following information:</p>
+            <ul class="- topic/ul " id="unique_2_Connect_42_ul_lvj_zp3_clc" nd:nd-id="ul_lvj_zp3_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Customer name.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Account number.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Available account balance.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Recent transactions.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Quick access to banking services.</p>
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_2_Connect_42_section_qp5_wp3_clc" nd:nd-id="section_qp5_wp3_clc">
+            <p class="- topic/p ">  Customers can use the dashboard to navigate to different sections of the
+                application.
+                    <fig class="- topic/fig " id="unique_2_Connect_42_fig_ryg_153_clc" nd:nd-id="fig_ryg_153_clc"><title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">   SmartBank Customer Dashboard</ph></title><image class="- topic/image " href="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Pictures/Screenshots/Screenshot%202026-11-02%20164254.png" id="unique_2_Connect_42_image_syg_153_clc" nd:nd-id="image_syg_153_clc" placement="break" width="600"/><image class="- topic/image " id="unique_2_Connect_42_image_k5m_dy3_clc" nd:nd-id="image_k5m_dy3_clc" placement="break">
+                        <alt class="- topic/alt ">Figure 4: SmartBank dashboard displaying account overview and banking
+                            services.</alt>
+                    </image></fig></p>
+        </section>
+        <section class="- topic/section " id="unique_2_Connect_42_section_mcw_2q3_clc" nd:nd-id="section_mcw_2q3_clc">
+            <title class="- topic/title ">How to Check Account Balance</title>
+            <p class="- topic/p ">Follow these steps to check your account balance:</p>
+            <p class="- topic/p ">
+                <ol class="- topic/ol " id="unique_2_Connect_42_ol_irb_jq3_clc" nd:nd-id="ol_irb_jq3_clc">
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Log in to the SmartBank application.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Open the dashboard.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Select Balance Enquiry.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">View your available account balance.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Return to the dashboard when finished.</p>
+                    </li>
+                </ol>
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_2_Connect_42_section_vbw_2q3_clc" nd:nd-id="section_vbw_2q3_clc">
+            <p class="- topic/p ">
+                <fig class="- topic/fig " id="unique_2_Connect_42_fig_yvc_253_clc" nd:nd-id="fig_yvc_253_clc"><title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">  SmartBank Account Balance Screen</ph></title><image class="- topic/image " href="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Pictures/Screenshots/Screenshot%202026-11-02%20164310.png" id="unique_2_Connect_42_image_zvc_253_clc" nd:nd-id="image_zvc_253_clc" placement="break" width="600"/><image class="- topic/image " id="unique_2_Connect_42_image_jfy_gy3_clc" nd:nd-id="image_jfy_gy3_clc" placement="break" scale="100">
+                        <alt class="- topic/alt ">Figure 5: SmartBank account balance and account details.</alt>
+                    </image></fig>
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_2_Connect_42_section_tld_mq3_clc" nd:nd-id="section_tld_mq3_clc">
+            <title class="- topic/title ">How to Transfer Money</title>
+            <p class="- topic/p ">Follow these steps to transfer money using SmartBank:</p>
+            <p class="- topic/p ">
+                <ol class="- topic/ol ">
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Log in to the SmartBank application.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Open the dashboard.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Select Fund Transfer.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Enter the recipient's account number.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Enter the transfer amount.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Review the recipient details and amount.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Click Confirm Transfer.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">After successful transfer, a confirmation message will appear.</p>
+                    </li>
+                </ol>
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_2_Connect_42_section_yn3_m43_clc" nd:nd-id="section_yn3_m43_clc">
+            <p class="- topic/p ">
+                <fig class="- topic/fig " id="unique_2_Connect_42_fig_frn_n53_clc" nd:nd-id="fig_frn_n53_clc"><title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">      SmartBank Fund Transfer Screen</ph></title><image class="- topic/image " href="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Pictures/Screenshots/Screenshot%202026-11-02%20164659.png" id="unique_2_Connect_42_image_grn_n53_clc" nd:nd-id="image_grn_n53_clc" placement="break" width="600"/><image class="- topic/image " id="unique_2_Connect_42_image_z4m_3y3_clc" nd:nd-id="image_z4m_3y3_clc" placement="break" scale="100">
+                        <alt class="- topic/alt ">Figure 6: SmartBank fund transfer form.</alt>
+                    </image></fig>
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_2_Connect_42_section_qxs_vq3_clc" nd:nd-id="section_qxs_vq3_clc">
+            <title class="- topic/title ">How to View Transaction History</title>
+            <p class="- topic/p ">Follow these steps to view previous transactions:</p>
+            <p class="- topic/p ">
+                <ol class="- topic/ol ">
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Log in to the SmartBank application.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Open the dashboard.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Select Transaction History.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">View the list of previous transactions.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Check the transaction date, amount, type, and status.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Use the available filters to find a specific transaction, if required.
+                        </p>
+                    </li>
+                </ol>
+                <fig class="- topic/fig " id="unique_2_Connect_42_fig_qm2_w53_clc" nd:nd-id="fig_qm2_w53_clc"><title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">      SmartBank Transaction History Screen</ph></title><image class="- topic/image " href="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Pictures/Screenshots/Screenshot%202026-11-02%20164712.png" id="unique_2_Connect_42_image_rm2_w53_clc" nd:nd-id="image_rm2_w53_clc" placement="break" width="600"/></fig>
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_2_Connect_42_section_vvv_br3_clc" nd:nd-id="section_vvv_br3_clc">
+            <title class="- topic/title ">How to Reset Password</title>
+            <p class="- topic/p ">Follow these steps to reset your SmartBank password:</p>
+            <p class="- topic/p ">
+                <ol class="- topic/ol ">
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Open the SmartBank login page.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Click Forgot Password.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Enter your registered email address.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Click Submit.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Follow the password reset instructions sent to your email.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Create a new password.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Log in using your new password.</p>
+                    </li>
+                </ol>
+            </p>
+        </section>
+        <p class="- topic/p "> </p>
+        <section class="- topic/section " id="unique_2_Connect_42_section_fvv_br3_clc" nd:nd-id="section_fvv_br3_clc">
+            <p class="- topic/p ">
+                <fig class="- topic/fig " id="unique_2_Connect_42_fig_j3v_mv3_clc" nd:nd-id="fig_j3v_mv3_clc"><title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">   SmartBank Forgot Password Screen</ph></title><image class="- topic/image " href="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Pictures/Screenshots/Screenshot%202026-11-02%20165228.png" id="unique_2_Connect_42_image_k3v_mv3_clc" nd:nd-id="image_k3v_mv3_clc" placement="break" width="600"/></fig>
+            </p>
+        </section>
+        <fig class="- topic/fig " id="unique_2_Connect_42_fig_fqk_qv3_clc" nd:nd-id="fig_fqk_qv3_clc"><title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">    SmartBank New Password Screen</ph></title><image class="- topic/image " href="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Pictures/Screenshots/Screenshot%202026-11-02%20165241.png" id="unique_2_Connect_42_image_gqk_qv3_clc" nd:nd-id="image_gqk_qv3_clc" placement="break" width="600"/></fig>
+        <p class="- topic/p "><xref class="- topic/xref " href="#unique_3" type="reference"><?ditaot usertext?>If you face any password reset
+                problems, refer to the SmartBank Troubleshooting Guide.</xref></p>
+        <section class="- topic/section " id="unique_2_Connect_42_section_zfq_fr3_clc" nd:nd-id="section_zfq_fr3_clc">
+            <title class="- topic/title ">Notification</title>
+            <p class="- topic/p ">SmartBank provides notifications to keep customers informed about important banking
+                activities.</p>
+            <p class="- topic/p ">Customers may receive notifications for:</p>
+            <p class="- topic/p ">
+                <ol class="- topic/ol ">
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Successful fund transfers.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Failed transactions.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Account-related updates.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Password changes.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Important service announcements.</p>
+                    </li>
+                </ol>
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_2_Connect_42_section_afq_fr3_clc" nd:nd-id="section_afq_fr3_clc">
+            <p class="- topic/p "> Customers can view their notifications by selecting the Notifications option in the
+                application.                                                                                           </p>
+            <fig class="- topic/fig " id="unique_2_Connect_42_fig_zls_gcj_clc" nd:nd-id="fig_zls_gcj_clc"><title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">     SmartBank Notifications Screen</ph></title><image class="- topic/image " href="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Pictures/Screenshots/Screenshot%202026-11-02%20165313.png" id="unique_2_Connect_42_image_ams_gcj_clc" nd:nd-id="image_ams_gcj_clc" placement="break" width="600">
+                    <alt class="- topic/alt ">Figure 10: SmartBank notifications displaying banking updates.</alt>
+                </image></fig>
+        </section>
+        <p class="- topic/p "> </p>
+        <section class="- topic/section " id="unique_2_Connect_42_section_d1q_nr3_clc" nd:nd-id="section_d1q_nr3_clc">
+            <title class="- topic/title ">Conclusion</title>
+            <p class="- topic/p ">The SmartBank application provides customers with easy access to essential banking
+                services. By following this guide, customers can perform common banking activities
+                and manage their accounts through the application.</p>
+        </section>
+        <section class="- topic/section " id="unique_2_Connect_42_section_kzp_nr3_clc" nd:nd-id="section_kzp_nr3_clc">
+            <p class="- topic/p "> </p>
+        </section>
+    </body>
+</topic><topic break-before="true" is-chapter="true" class="- topic/topic " id="unique_4" topicrefclass="- map/topicref " nd:nd-id="smartbank_administrator_guide" oid="smartbank_administrator_guide" specializations="@props/deliveryTarget">
+    <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">SmartBank Administrator Guide</ph></title>
+    <body class="- topic/body ">
+        <section class="- topic/section " id="unique_4_Connect_42_section_ft2_y34_clc" nd:nd-id="section_ft2_y34_clc">
+            <title class="- topic/title ">1. Introduction</title>
+            <p class="- topic/p ">The SmartBank Administrator Guide explains how administrators manage and maintain the
+                SmartBank digital banking application.</p>
+            <p class="- topic/p ">This guide provides instructions for managing customer accounts, monitoring
+                transactions, reviewing application activities, and maintaining customer
+                information.
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_4_Connect_42_section_hrk_cj4_clc" nd:nd-id="section_hrk_cj4_clc">
+            <title class="- topic/title ">2. Purpose of This Guide</title>
+            <p class="- topic/p ">This guide helps administrators understand their responsibilities and perform
+                administrative tasks efficiently. It provides clear instructions for managing the
+                application's administrative features.
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_4_Connect_42_section_ypq_xj4_clc" nd:nd-id="section_ypq_xj4_clc">
+            <title class="- topic/title ">3. Administrator Responsibilities</title>
+            <p class="- topic/p "> Administrators are responsible for:</p>
+            <p class="- topic/p ">
+                <ol class="- topic/ol ">
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Managing customer accounts.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Reviewing customer information.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Monitoring banking transactions.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Managing user access.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Reviewing application activities.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Handling customer-related issues.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Maintaining application information.
+                        </p>
+                    </li>
+                </ol>
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_4_Connect_42_section_qqs_fj4_clc" nd:nd-id="section_qqs_fj4_clc">
+            <title class="- topic/title ">4. Administrator Login</title>
+            <p class="- topic/p ">Follow these steps to access the administrator account:</p>
+            <p class="- topic/p ">
+                <ol class="- topic/ol ">
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Open the SmartBank application.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Navigate to the administrator login page.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Enter the administrator username.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Enter the administrator password.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Click Login.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">After successful authentication, the administrator dashboard will appear.
+                        </p>
+                    </li>
+                </ol>
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_4_Connect_42_section_jqs_fj4_clc" nd:nd-id="section_jqs_fj4_clc">
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_4_Connect_42_section_t3t_3j4_clc" nd:nd-id="section_t3t_3j4_clc">
+            <title class="- topic/title ">5. Administrator Dashboard</title>
+            <p class="- topic/p ">The administrator dashboard provides an overview of application activities.</p>
+            <p class="- topic/p ">It displays the following information:</p>
+            <ul class="- topic/ul " id="unique_4_Connect_42_ul_sjq_mj4_clc" nd:nd-id="ul_sjq_mj4_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">View registered customers.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Search for customers.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">View customer details.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Update customer information.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Review customer account status.</p>
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_4_Connect_42_section_n3t_3j4_clc" nd:nd-id="section_n3t_3j4_clc">
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_4_Connect_42_section_dw5_ck4_clc" nd:nd-id="section_dw5_ck4_clc">
+            <title class="- topic/title ">6. Customer Management</title>
+            <p class="- topic/p ">The Customer Management module allows administrators to manage customer
+                information.</p>
+            <p class="- topic/p ">Administrators can:</p>
+            <p class="- topic/p ">
+                <ol class="- topic/ol " id="unique_4_Connect_42_ol_rb4_hk4_clc" nd:nd-id="ol_rb4_hk4_clc">
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">View registered customers.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Search for customers.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">View customer details.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Update customer information.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Review customer account status.
+                        </p>
+                    </li>
+                </ol>
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_4_Connect_42_section_jr5_nj4_clc" nd:nd-id="section_jr5_nj4_clc">
+            <title class="- topic/title ">7. Account Management</title>
+            <p class="- topic/p ">The Account Management module helps administrators review customer account
+                information.</p>
+            <p class="- topic/p ">Administrators can:</p>
+            <p class="- topic/p ">
+                <ol class="- topic/ol ">
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">View customer account details.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Check account status.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Review account information.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Identify inactive accounts.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Update permitted account details.</p>
+                    </li>
+                </ol>
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_4_Connect_42_section_br5_nj4_clc" nd:nd-id="section_br5_nj4_clc">
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_4_Connect_42_section_h3d_rj4_clc" nd:nd-id="section_h3d_rj4_clc">
+            <title class="- topic/title ">8. Transaction Monitoring</title>
+            <p class="- topic/p ">The Transaction Monitoring module allows administrators to review banking
+                transactions.</p>
+            <p class="- topic/p ">Follow these steps:</p>
+            <p class="- topic/p ">
+                <ol class="- topic/ol ">
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Open the administrator dashboard.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Select Transaction Management.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">View the transaction list.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Search for a specific transaction.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Review the transaction amount, date, and status.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Open transaction details when required.</p>
+                    </li>
+                </ol>
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_4_Connect_42_section_xhd_rj4_clc" nd:nd-id="section_xhd_rj4_clc">
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_4_Connect_42_section_tgr_4k4_clc" nd:nd-id="section_tgr_4k4_clc">
+            <title class="- topic/title ">9. User Access Management</title>
+            <p class="- topic/p ">User Access Management helps administrators control access to the application.</p>
+            <p class="- topic/p ">Administrators can:</p>
+            <p class="- topic/p ">
+                <ol class="- topic/ol ">
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">View registered users.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Review user roles.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Manage permitted access.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Update user status.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Review access-related activities.</p>
+                    </li>
+                </ol>
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_4_Connect_42_section_lgr_4k4_clc" nd:nd-id="section_lgr_4k4_clc">
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_4_Connect_42_section_rhm_sk4_clc" nd:nd-id="section_rhm_sk4_clc">
+            <title class="- topic/title ">10. Notification Management</title>
+            <p class="- topic/p ">Administrators can manage important application notifications.</p>
+            <p class="- topic/p ">They can:</p>
+            <p class="- topic/p ">
+                <ol class="- topic/ol ">
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">View existing notifications.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Create new announcements.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Update notification information.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Publish important service updates.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Review notification status.</p>
+                    </li>
+                </ol>
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_4_Connect_42_section_hhm_sk4_clc" nd:nd-id="section_hhm_sk4_clc">
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_4_Connect_42_section_bms_vk4_clc" nd:nd-id="section_bms_vk4_clc">
+            <title class="- topic/title ">11. Security Guidelines</title>
+            <p class="- topic/p ">Administrators should follow these security practices:</p>
+            <ul class="- topic/ul " id="unique_4_Connect_42_ul_gjq_xk4_clc" nd:nd-id="ul_gjq_xk4_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Use strong passwords.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Never share administrator login credentials.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Log out after completing administrative tasks.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Review account activities regularly.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Provide access only to authorized users.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Protect confidential customer information.</p>
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_4_Connect_42_section_sls_vk4_clc" nd:nd-id="section_sls_vk4_clc">
+            <p class="- topic/p "><xref class="- topic/xref " href="#unique_5" type="reference"><?ditaot usertext?>If you need more information about
+                    application security, refer to the SmartBank Security Guide. </xref>
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_4_Connect_42_section_t31_zk4_clc" nd:nd-id="section_t31_zk4_clc">
+            <title class="- topic/title ">12. Troubleshooting</title>
+            <p class="- topic/p ">The following table describes common administrative issues and their solutions.</p>
+            <p class="- topic/p ">
+                <table class="- topic/table " colsep="1" frame="all" id="unique_4_Connect_42_table_fbk_fl4_clc" nd:nd-id="table_fbk_fl4_clc" rowsep="1">
+                    <tgroup class="- topic/tgroup " cols="2">
+                        <colspec class="- topic/colspec " colname="col1" colnum="1" colwidth="1*" xtrc="colspec:1;281:73" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_administrator_guide.dita" style="width:50%;"/>
+                        <colspec class="- topic/colspec " colname="col2" colnum="2" colwidth="1*" xtrc="colspec:2;282:73" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_administrator_guide.dita" style="width:50%;"/>
+                        <thead class="- topic/thead ">
+                            <row class="- topic/row "><entry class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="1">Issue</entry><entry class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="1">Recommended solution</entry></row>
+                        </thead>
+                        <tbody class="- topic/tbody ">
+                            <row class="- topic/row "><entry class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="2">Unable to log in</entry><entry class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="2">Verify username and password.</entry></row>
+                            <row class="- topic/row "><entry class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="3">Dashboard not loading</entry><entry class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="3">Refresh the application.</entry></row>
+                            <row class="- topic/row "><entry class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="4">Customer details not displaying</entry><entry class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="4">Check the customer record and try again.</entry></row>
+                            <row class="- topic/row "><entry class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="5">Transaction details unavailable</entry><entry class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="5">Verify the transaction reference.</entry></row>
+                            <row class="- topic/row "><entry class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="6">Notifications not appearing</entry><entry class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="6">Check notification settings.</entry></row>
+                        </tbody>
+                    </tgroup>
+                </table>
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_4_Connect_42_section_k31_zk4_clc" nd:nd-id="section_k31_zk4_clc">
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_4_Connect_42_section_u4c_4l4_clc" nd:nd-id="section_u4c_4l4_clc">
+            <title class="- topic/title ">13. Best Practices</title>
+            <p class="- topic/p ">Administrators should:</p>
+            <p class="- topic/p ">
+                <ol class="- topic/ol " id="unique_4_Connect_42_ol_tvy_pl4_clc" nd:nd-id="ol_tvy_pl4_clc">
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Review customer information regularly.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Monitor transactions carefully.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Maintain accurate application records.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Follow security guidelines.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Report unusual activities.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Keep administrative information updated.</p>
+                    </li>
+                </ol>
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_4_Connect_42_section_i4c_4l4_clc" nd:nd-id="section_i4c_4l4_clc">
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_4_Connect_42_section_cvq_ql4_clc" nd:nd-id="section_cvq_ql4_clc">
+            <title class="- topic/title ">14. Conclusion</title>
+            <p class="- topic/p ">The SmartBank Administrator Guide provides instructions for managing customer
+                accounts, monitoring transactions, controlling user access, and maintaining
+                application information.</p>
+            <p class="- topic/p ">By following these guidelines, administrators can manage the application efficiently
+                and maintain a secure banking environment.</p>
+        </section>
+        <section class="- topic/section " id="unique_4_Connect_42_section_r5q_ql4_clc" nd:nd-id="section_r5q_ql4_clc">
+            <p class="- topic/p "> </p>
+        </section>
+    </body>
+</topic><topic break-before="true" is-chapter="true" class="- topic/topic " id="unique_6" topicrefclass="- map/topicref " nd:nd-id="smartbank_installation_and_configuration_guide" oid="smartbank_installation_and_configuration_guide" specializations="@props/deliveryTarget">
+    <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">SmartBank Installation and Configuration Guide</ph></title>
+    <body class="- topic/body ">
+        <p class="- topic/p "/>
+        <section class="- topic/section " id="unique_6_Connect_42_section_nzn_fm4_clc" nd:nd-id="section_nzn_fm4_clc">
+            <title class="- topic/title ">1. Introduction</title>
+            <p class="- topic/p ">The SmartBank Installation and Configuration Guide explains the basic requirements
+                and procedures for installing and configuring the SmartBank digital banking
+                application.</p>
+            <p class="- topic/p ">This guide helps administrators and technical teams understand the installation
+                process, initial setup, and application configuration.    </p>
+        </section>
+        <section class="- topic/section " id="unique_6_Connect_42_section_g5f_3m4_clc" nd:nd-id="section_g5f_3m4_clc">
+            <title class="- topic/title ">2. Purpose of This Guide</title>
+            <p class="- topic/p ">The purpose of this guide is to provide clear instructions for preparing, installing,
+                and configuring the SmartBank application.</p>
+            <p class="- topic/p ">It also explains the system requirements and basic troubleshooting procedures.
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_6_Connect_42_section_qng_lm4_clc" nd:nd-id="section_qng_lm4_clc">
+            <title class="- topic/title ">3. System Requirements</title>
+            <p class="- topic/p ">Before installing SmartBank, ensure that the system meets the following
+                requirements.</p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Hardware Requirements</b></p>
+            <ul class="- topic/ul " id="unique_6_Connect_42_ul_v4n_4m4_clc" nd:nd-id="ul_v4n_4m4_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Computer or laptop.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Minimum 4 GB RAM.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Minimum 10 GB available storage.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Stable internet connection.</p>
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_6_Connect_42_section_ing_lm4_clc" nd:nd-id="section_ing_lm4_clc">
+            <p class="- topic/p ">
+                <b class="+ topic/ph hi-d/b ">Software Requirements   </b>
+                <ul class="- topic/ul " id="unique_6_Connect_42_ul_wxd_5m4_clc" nd:nd-id="ul_wxd_5m4_clc">
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Windows, Linux, or macOS operating system.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Updated web browser.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Database management system.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Required application server.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Internet connection.</p>
+                    </li>
+                </ul>
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_6_Connect_42_section_pkv_vm4_clc" nd:nd-id="section_pkv_vm4_clc">
+            <title class="- topic/title ">4. Supported Platforms</title>
+            <p class="- topic/p ">SmartBank is designed to support the following platforms:</p>
+            <p class="- topic/p ">
+                <ol class="- topic/ol ">
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Windows computers.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Linux computers.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">macOS computers.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Android smartphones.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">iOS smartphones.</p>
+                    </li>
+                </ol>
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_6_Connect_42_section_ikv_vm4_clc" nd:nd-id="section_ikv_vm4_clc">
+            <p class="- topic/p "> Customers can access the application through a supported web browser or mobile
+                application.                                                                   </p>
+        </section>
+        <section class="- topic/section " id="unique_6_Connect_42_section_k32_1n4_clc" nd:nd-id="section_k32_1n4_clc">
+            <title class="- topic/title ">5. Installation Preparation</title>
+            <p class="- topic/p ">Before starting the installation process, complete the following checks:</p>
+            <ol class="- topic/ol " id="unique_6_Connect_42_ol_dgg_cn4_clc" nd:nd-id="ol_dgg_cn4_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Verify that the system meets the minimum requirements.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Check available storage space.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Ensure that an internet connection is available.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Obtain the authorized SmartBank installation package.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Verify that the installation files are available.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Close unnecessary applications before installation.</p>
+                </li>
+            </ol>
+        </section>
+        <section class="- topic/section " id="unique_6_Connect_42_section_d32_1n4_clc" nd:nd-id="section_d32_1n4_clc">
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_6_Connect_42_section_r2d_dn4_clc" nd:nd-id="section_r2d_dn4_clc">
+            <title class="- topic/title ">6. Application Installation</title>
+            <p class="- topic/p ">Follow these general steps to install SmartBank:</p>
+            <ol class="- topic/ol " id="unique_6_Connect_42_ol_wkp_2n4_clc" nd:nd-id="ol_wkp_2n4_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Locate the SmartBank installation package.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Open the installation package.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Review the installation instructions.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Accept the required installation settings.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Select the installation location.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Start the installation process.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Wait until the installation is completed.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Launch the SmartBank application.</p>
+                </li>
+            </ol>
+            <p class="- topic/p ">After successful installation, the application is ready for initial
+                configuration.</p>
+        </section>
+        <section class="- topic/section " id="unique_6_Connect_42_section_k2d_dn4_clc" nd:nd-id="section_k2d_dn4_clc">
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_6_Connect_42_section_zhm_fn4_clc" nd:nd-id="section_zhm_fn4_clc">
+            <title class="- topic/title ">7. Initial Configuration</title>
+            <p class="- topic/p ">After installation, administrators must complete the initial configuration.</p>
+            <p class="- topic/p ">Follow these steps:</p>
+            <ol class="- topic/ol " id="unique_6_Connect_42_ol_kcz_gn4_clc" nd:nd-id="ol_kcz_gn4_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Open the SmartBank application.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Access the administrator configuration page.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Enter the required application settings.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Configure the database connection.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Set the application environment.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Save the configuration.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Restart the application if required.</p>
+                </li>
+            </ol>
+        </section>
+        <section class="- topic/section " id="unique_6_Connect_42_section_dj4_hn4_clc" nd:nd-id="section_dj4_hn4_clc">
+            <title class="- topic/title ">8. Database Configuration</title>
+            <p class="- topic/p ">The database stores customer information, account details, and transaction
+                records.</p>
+            <p class="- topic/p ">Administrators should configure the following database settings:</p>
+            <ul class="- topic/ul " id="unique_6_Connect_42_ul_bvv_3n4_clc" nd:nd-id="ul_bvv_3n4_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Database server address.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Database name.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Database username.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Database password.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Database connection port.</p>
+                </li>
+            </ul>
+            <p class="- topic/p ">After entering the required details, test the database connection to ensure that the
+                application can communicate with the database.          </p>
+        </section>
+        <section class="- topic/section " id="unique_6_Connect_42_section_zdv_jn4_clc" nd:nd-id="section_zdv_jn4_clc">
+            <title class="- topic/title ">9. Network Configuration</title>
+            <p class="- topic/p ">SmartBank requires a stable network connection to provide online banking
+                services.</p>
+            <p class="- topic/p ">Administrators should:</p>
+            <ol class="- topic/ol " id="unique_6_Connect_42_ol_cbm_ln4_clc" nd:nd-id="ol_cbm_ln4_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Verify internet connectivity.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Configure the required network settings.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Enable secure communication.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Check application server connectivity.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Test access through the supported web browser.</p>
+                </li>
+            </ol>
+        </section>
+        <section class="- topic/section " id="unique_6_Connect_42_section_rdv_jn4_clc" nd:nd-id="section_rdv_jn4_clc">
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_6_Connect_42_section_tb2_mn4_clc" nd:nd-id="section_tb2_mn4_clc">
+            <title class="- topic/title ">10. User Account Setup</title>
+            <p class="- topic/p ">After completing the initial configuration, administrators can set up user
+                access.</p>
+            <p class="- topic/p ">Follow these steps:</p>
+            <ol class="- topic/ol " id="unique_6_Connect_42_ol_ivj_nn4_clc" nd:nd-id="ol_ivj_nn4_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Open the administrator dashboard.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Select User Management.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Create the required administrator account.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Enter the user details.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Assign the appropriate access role.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Save the account information.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Verify that the account can log in.</p>
+                </li>
+            </ol>
+        </section>
+        <section class="- topic/section " id="unique_6_Connect_42_section_ib2_mn4_clc" nd:nd-id="section_ib2_mn4_clc">
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_6_Connect_42_section_kqk_pn4_clc" nd:nd-id="section_kqk_pn4_clc">
+            <title class="- topic/title ">11. Security Configuration</title>
+            <p class="- topic/p ">Administrators should apply the following security settings:</p>
+            <ol class="- topic/ol " id="unique_6_Connect_42_ol_qq3_rn4_clc" nd:nd-id="ol_qq3_rn4_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Configure strong password requirements.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Restrict access to authorized users.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Enable secure communication.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Protect database credentials.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Review application access permissions.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Perform regular security checks.</p>
+                </li>
+            </ol>
+        </section>
+        <section class="- topic/section " id="unique_6_Connect_42_section_shm_fn4_clc" nd:nd-id="section_shm_fn4_clc">
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_6_Connect_42_section_zbd_sn4_clc" nd:nd-id="section_zbd_sn4_clc">
+            <title class="- topic/title ">12. Installation Verification</title>
+            <p class="- topic/p ">After completing the installation and configuration, verify that the application is
+                working correctly.</p>
+            <p class="- topic/p ">Use the following checklist:</p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">☐</b>Application launches successfully.</p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">☐</b>Administrator login works.</p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">☐</b>Database connection is successful.</p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">☐</b>Dashboard displays correctly.</p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">☐</b>User management is accessible.</p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">☐</b>Application pages load correctly.</p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">☐</b>Network connectivity is available</p>
+        </section>
+        <section class="- topic/section " id="unique_6_Connect_42_section_obd_sn4_clc" nd:nd-id="section_obd_sn4_clc">
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_6_Connect_42_section_jx2_j44_clc" nd:nd-id="section_jx2_j44_clc">
+            <title class="- topic/title ">13. Troubleshooting</title>
+            <p class="- topic/p ">The following table describes common installation and configuration issues.</p>
+            <p class="- topic/p ">
+                <table class="- topic/table " colsep="1" frame="all" id="unique_6_Connect_42_table_l4h_m44_clc" nd:nd-id="table_l4h_m44_clc" rowsep="1">
+                    <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper "/></title>
+                    <tgroup class="- topic/tgroup " cols="2">
+                        <colspec class="- topic/colspec " colname="col1" colnum="1" colwidth="1*" xtrc="colspec:1;314:73" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_installation_and_configuration_guide.dita" style="width:50%;"/>
+                        <colspec class="- topic/colspec " colname="col2" colnum="2" colwidth="1*" xtrc="colspec:2;315:73" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_installation_and_configuration_guide.dita" style="width:50%;"/>
+                        <thead class="- topic/thead ">
+                            <row class="- topic/row "><entry class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="1">Issue </entry><entry class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="1">Recommend Solution</entry></row>
+                        </thead>
+                        <tbody class="- topic/tbody ">
+                            <row class="- topic/row "><entry class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="2">Installation fails</entry><entry class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="2">Check system requirements and installation files.</entry></row>
+                            <row class="- topic/row "><entry class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="3">Application does not open</entry><entry class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="3">Restart the application and check the installation.</entry></row>
+                            <row class="- topic/row "><entry class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="4">Database connection fails</entry><entry class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="4">Verify database connection settings.</entry></row>
+                            <row class="- topic/row "><entry class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="5">Login is unsuccessful</entry><entry class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="5">Check the username and password.</entry></row>
+                            <row class="- topic/row "><entry class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="6">Dashboard does not load</entry><entry class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="6">Check network connectivity.</entry></row>
+                            <row class="- topic/row "><entry class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="7">Application responds slowly</entry><entry class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="7">Check available system resources and network
+                                    connection.</entry></row>
+                        </tbody>
+                    </tgroup>
+                </table>
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_6_Connect_42_section_zw2_j44_clc" nd:nd-id="section_zw2_j44_clc">
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_6_Connect_42_section_g2h_z44_clc" nd:nd-id="section_g2h_z44_clc">
+            <title class="- topic/title ">14. Maintenance Guidelines</title>
+            <p class="- topic/p ">Administrators should perform regular maintenance to ensure application
+                reliability.</p>
+            <p class="- topic/p ">Recommended activities include:</p>
+            <ol class="- topic/ol " id="unique_6_Connect_42_ol_dll_1p4_clc" nd:nd-id="ol_dll_1p4_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Review application logs.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Monitor database performance.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Update application components when required.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Maintain regular data backups.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Review user access permissions.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Check system performance.</p>
+                </li>
+            </ol>
+        </section>
+        <section class="- topic/section " id="unique_6_Connect_42_section_udh_z44_clc" nd:nd-id="section_udh_z44_clc">
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_6_Connect_42_section_qsf_bp4_clc" nd:nd-id="section_qsf_bp4_clc">
+            <title class="- topic/title ">15. Conclusion</title>
+            <p class="- topic/p ">This guide provides the basic procedures for installing and configuring the SmartBank
+                digital banking application.</p>
+            <p class="- topic/p ">By following these instructions, administrators and technical teams can prepare the
+                application environment, configure essential settings, and verify the
+                installation.</p>
+        </section>
+        <section class="- topic/section " id="unique_6_Connect_42_section_bsf_bp4_clc" nd:nd-id="section_bsf_bp4_clc">
+            <p class="- topic/p "> </p>
+        </section>
+    </body>
+</topic><reference break-before="true" is-chapter="true" class="- topic/topic       reference/reference " id="unique_7" topicrefclass="- map/topicref " nd:nd-id="smartbank_api_reference" oid="smartbank_api_reference" specializations="@props/deliveryTarget">
+    <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">SmartBank API Reference</ph></title>
+    <refbody class="- topic/body        reference/refbody ">
+        <section class="- topic/section " id="unique_7_Connect_42_section_ixf_yp4_clc" nd:nd-id="section_ixf_yp4_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">1. Introduction</b></title>
+            <p class="- topic/p ">The SmartBank API Reference describes the Application Programming Interfaces (APIs)
+                used by the proposed SmartBank digital banking application.</p>
+            <p class="- topic/p ">APIs allow different application modules to communicate and exchange information.
+                They support customer registration, login, account balance enquiry, fund transfers,
+                transaction history, and notifications.</p>
+            <p class="- topic/p ">This document explains the API endpoints, request methods, parameters, sample
+                requests, and responses.       </p>
+        </section>
+        <section class="- topic/section " id="unique_7_Connect_42_section_u2h_1q4_clc" nd:nd-id="section_u2h_1q4_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">2. API Overview</b></title>
+            <p class="- topic/p ">The SmartBank application provides the following API services:<ul class="- topic/ul " id="unique_7_Connect_42_ul_pzy_2q4_clc" nd:nd-id="ul_pzy_2q4_clc">
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Customer Registration API</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Customer Login API</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Account Balance API</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Fund Transfer API</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Transaction History API</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Password Reset API</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Notification API</p>
+                    </li>
+                </ul>
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_7_Connect_42_section_dqn_jq4_clc" nd:nd-id="section_dqn_jq4_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">3. API Base URL</b></title>
+            <p class="- topic/p ">The base URL is the common address used to access the SmartBank APIs.</p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Base URL:</b></p>
+            <p class="- topic/p "><codeph class="+ topic/ph pr-d/codeph ">https://api.smartbank.example/v1</codeph></p>
+            <p class="- topic/p ">All API endpoints are added to this base URL.</p>
+        </section>
+        <section class="- topic/section " id="unique_7_Connect_42_section_wpn_jq4_clc" nd:nd-id="section_wpn_jq4_clc">
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_7_Connect_42_section_dmc_nq4_clc" nd:nd-id="section_dmc_nq4_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">4. Authentication</b></title>
+            <p class="- topic/p ">Authentication verifies the identity of a customer before allowing access to
+                protected services.</p>
+            <p class="- topic/p ">SmartBank uses a bearer access token for authenticated API requests.</p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Authorization Header:</b></p>
+            <p class="- topic/p ">
+                <codeblock class="+ topic/pre pr-d/codeblock " id="unique_7_Connect_42_codeblock_dwy_4q4_clc" nd:nd-id="codeblock_dwy_4q4_clc" xml:space="preserve">Authorization: Bearer &lt;access_token&gt;</codeblock>
+            </p>
+            <p class="- topic/p ">The customer must include a valid access token when accessing protected
+                endpoints.</p>
+        </section>
+        <section class="- topic/section " id="unique_7_Connect_42_section_wlc_nq4_clc" nd:nd-id="section_wlc_nq4_clc">
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_7_Connect_42_section_wfy_rq4_clc" nd:nd-id="section_wfy_rq4_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">5. Customer Registration API</b></title>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Purpose:</b> Creates a new customer account in SmartBank.</p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Endpoint:</b>
+                <codeph class="+ topic/ph pr-d/codeph ">/customers/register</codeph></p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">HTTP Method:</b> POST</p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Request Parameters:</b></p>
+        </section>
+        <section class="- topic/section " id="unique_7_Connect_42_section_lfy_rq4_clc" nd:nd-id="section_lfy_rq4_clc">
+            <p class="- topic/p ">
+                <table class="- topic/table " colsep="1" frame="all" id="unique_7_Connect_42_table_b1c_vq4_clc" nd:nd-id="table_b1c_vq4_clc" rowsep="1">
+                    <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper "/></title>
+                    <tgroup class="- topic/tgroup " cols="3">
+                        <colspec class="- topic/colspec " colname="col1" colnum="1" colwidth="1*" xtrc="colspec:1;81:73" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_api_reference.dita" style="width:33.3333%;"/>
+                        <colspec class="- topic/colspec " colname="col2" colnum="2" colwidth="1*" xtrc="colspec:2;82:73" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_api_reference.dita" style="width:33.3333%;"/>
+                        <colspec class="- topic/colspec " colname="col3" colnum="3" colwidth="1*" xtrc="colspec:3;83:73" xtrf="file:/C:/Users/MUHAMMAD%20SULIMAN/OneDrive/Desktop/SmartBank_Technical_Documentation/smartbank_api_reference.dita" style="width:33.3333%;"/>
+                        <thead class="- topic/thead ">
+                            <row class="- topic/row "><entry class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="1">Parameter</entry><entry class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="1">Type</entry><entry class="- topic/entry " colname="col3" dita-ot:x="3" dita-ot:y="1">Description</entry></row>
+                        </thead>
+                        <tbody class="- topic/tbody ">
+                            <row class="- topic/row "><entry class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="2">name</entry><entry class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="2">String</entry><entry class="- topic/entry " colname="col3" dita-ot:x="3" dita-ot:y="2">Customer's full name</entry></row>
+                            <row class="- topic/row "><entry class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="3">email</entry><entry class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="3">String</entry><entry class="- topic/entry " colname="col3" dita-ot:x="3" dita-ot:y="3">Customer's email address</entry></row>
+                            <row class="- topic/row "><entry class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="4">moble</entry><entry class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="4">String</entry><entry class="- topic/entry " colname="col3" dita-ot:x="3" dita-ot:y="4">Customer's mobile number</entry></row>
+                            <row class="- topic/row "><entry class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="5">username</entry><entry class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="5">String</entry><entry class="- topic/entry " colname="col3" dita-ot:x="3" dita-ot:y="5">Login username </entry></row>
+                            <row class="- topic/row "><entry class="- topic/entry " colname="col1" dita-ot:x="1" dita-ot:y="6">pasaword</entry><entry class="- topic/entry " colname="col2" dita-ot:x="2" dita-ot:y="6">String</entry><entry class="- topic/entry " colname="col3" dita-ot:x="3" dita-ot:y="6">Account password</entry></row>
+                        </tbody>
+                    </tgroup>
+                </table>
+            </p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Sample Request:</b></p>
+            <p class="- topic/p ">Name: Rahul Kumar</p>
+            <p class="- topic/p ">Email: <xref class="- topic/xref " format="html" href="mailto:rahul@example.com" scope="external"><?ditaot usertext?>rahul@example.com</xref></p>
+            <p class="- topic/p ">Mobile: 9876543210</p>
+            <p class="- topic/p ">Username: rahul123</p>
+            <p class="- topic/p ">Password: ExamplePassword123                                                                                                                                                              </p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Sample Success Response:</b></p>
+            <p class="- topic/p ">Status: success</p>
+            <p class="- topic/p ">Message: Customer registered successfully</p>
+            <p class="- topic/p ">Customer ID: CUST1001</p>
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_7_Connect_42_section_tvp_bs4_clc" nd:nd-id="section_tvp_bs4_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">6. Customer Login API</b></title>
+            <p class="- topic/p ">Purpose: Authenticates a registered customer and provides an access token.</p>
+            <p class="- topic/p ">Endpoint: /customers/login</p>
+            <p class="- topic/p ">HTTP Method: POST</p>
+            <p class="- topic/p ">Request Parameters:</p>
+            <ul class="- topic/ul " id="unique_7_Connect_42_ul_z4t_ns4_clc" nd:nd-id="ul_z4t_ns4_clc">
+                <li class="- topic/li ">Username - Customer's Username</li>
+                <li class="- topic/li ">Password - Customer's Password
+                </li>
+            </ul>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Sample Request:</b></p>
+            <p class="- topic/p ">Username: rahul123</p>
+            <p class="- topic/p ">Password: ExamplePassword123                                                                                                                                                              </p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Sample Success Response:</b></p>
+            <p class="- topic/p ">Status: success</p>
+            <p class="- topic/p ">Message: Login successful</p>
+            <p class="- topic/p ">Access Token: sample_access_token</p>
+            <p class="- topic/p ">Token Type: Bearer
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_7_Connect_42_section_yhm_ft4_clc" nd:nd-id="section_yhm_ft4_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">7. Account Balance API</b></title>
+            <p class="- topic/p ">Purpose: Retrieves the available balance of the authenticated customer's account.</p>
+            <p class="- topic/p ">Endpoint: /accounts/balance</p>
+            <p class="- topic/p ">HTTP Method: GET</p>
+            <p class="- topic/p ">Authentication: Required</p>
+            <p class="- topic/p ">Request Header:</p>
+            <p class="- topic/p ">Authorization: Bearer &lt;access_token&gt;</p>
+            <p class="- topic/p ">Sample Success Response:</p>
+            <p class="- topic/p ">Status: success</p>
+            <p class="- topic/p ">Account Number: 123456789012</p>
+            <p class="- topic/p ">Currency: INR</p>
+            <p class="- topic/p ">Available Balance: 25000.00</p>
+        </section>
+        <section class="- topic/section " id="unique_7_Connect_42_section_phm_ft4_clc" nd:nd-id="section_phm_ft4_clc">
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_7_Connect_42_section_akj_lt4_clc" nd:nd-id="section_akj_lt4_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">8. Fund Transfer API</b></title>
+            <p class="- topic/p ">Purpose: Transfers money from the customer's account to another account.</p>
+            <p class="- topic/p ">Endpoint: /transactions/transfer</p>
+            <p class="- topic/p ">HTTP Method: POST</p>
+            <p class="- topic/p ">Authentication: Required</p>
+            <p class="- topic/p ">Request Parameters:</p>
+            <ul class="- topic/ul " id="unique_7_Connect_42_ul_kxl_4t4_clc" nd:nd-id="ul_kxl_4t4_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Recipient Account - Recipient's account number.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Amount – Amount to be transferred.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Remarks – Description of the transfer.
+                    </p>
+                </li>
+            </ul>
+            <p class="- topic/p ">Sample Request:</p>
+            <p class="- topic/p ">Recipient Account: 987654321098</p>
+            <p class="- topic/p ">Amount: 1500.00</p>
+            <p class="- topic/p ">Remarks: Personal transfer</p>
+            <p class="- topic/p ">Sample Success Response:</p>
+            <p class="- topic/p ">Status: success</p>
+            <p class="- topic/p ">Message: Transfer completed successfully</p>
+            <p class="- topic/p ">Transaction ID: TXN10001</p>
+            <p class="- topic/p ">Amount: 1500.00</p>
+            <p class="- topic/p ">Currency: INR
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_7_Connect_42_section_c2x_g54_clc" nd:nd-id="section_c2x_g54_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">9. Transaction History API</b></title>
+            <p class="- topic/p ">Purpose: Retrieves the transaction history of the authenticated customer.</p>
+            <p class="- topic/p ">Endpoint: /transactions/history</p>
+            <p class="- topic/p ">HTTP Method: GET</p>
+            <p class="- topic/p ">Authentication: Required</p>
+            <p class="- topic/p ">Optional Parameters:</p>
+            <ul class="- topic/ul " id="unique_7_Connect_42_ul_v4n_j54_clc" nd:nd-id="ul_v4n_j54_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">From Date – Start date for transaction search.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">To Date – End date for transaction search.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Page – Page number.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Limit – Number of records per page.</p>
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_7_Connect_42_section_vdx_g54_clc" nd:nd-id="section_vdx_g54_clc">
+            <p class="- topic/p ">Sample Request:</p>
+            <p class="- topic/p ">/transactions/history?page=1&amp;limit=10</p>
+            <p class="- topic/p ">Sample Success Response:</p>
+            <p class="- topic/p ">Status: success</p>
+            <p class="- topic/p ">Transaction Details:</p>
+            <p class="- topic/p ">Transaction ID: TXN10001</p>
+            <p class="- topic/p ">Type: Transfer</p>
+            <p class="- topic/p ">Amount: 1500.00</p>
+            <p class="- topic/p ">Currency: INR</p>
+            <p class="- topic/p ">Status: Completed</p>
+            <p class="- topic/p ">Date: 2026-11-03</p>
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_7_Connect_42_section_jpl_r54_clc" nd:nd-id="section_jpl_r54_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">10. Password Reset API</b></title>
+            <p class="- topic/p ">Purpose: Allows a customer to request password reset instructions.</p>
+            <p class="- topic/p ">Endpoint: /customers/forgot-password</p>
+            <p class="- topic/p ">HTTP Method: POST</p>
+            <p class="- topic/p ">Request Parameters:</p>
+            <ul class="- topic/ul " id="unique_7_Connect_42_ul_tzd_554_clc" nd:nd-id="ul_tzd_554_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Email – Customer's registered email address.</p>
+                </li>
+            </ul>
+            <p class="- topic/p ">Sample Request:</p>
+            <p class="- topic/p ">Email: <xref class="- topic/xref " format="html" href="mailto:rahul@example.com" scope="external"><?ditaot usertext?>rahul@example.com</xref></p>
+            <p class="- topic/p ">Sample Success Response:</p>
+            <p class="- topic/p ">Status: success</p>
+            <p class="- topic/p ">Message: If the account exists, password reset instructions will be sent.
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_7_Connect_42_section_ik2_w54_clc" nd:nd-id="section_ik2_w54_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">11. Notification API</b></title>
+            <p class="- topic/p ">Purpose: Retrieves notifications for the authenticated customer.</p>
+            <p class="- topic/p ">Endpoint: /notifications</p>
+            <p class="- topic/p ">HTTP Method: GET</p>
+            <p class="- topic/p ">Authentication: Required</p>
+            <p class="- topic/p ">Sample Success Response:</p>
+            <p class="- topic/p ">Status: success</p>
+            <p class="- topic/p ">Notification Details:</p>
+            <p class="- topic/p ">Notification ID: NOT1001</p>
+            <p class="- topic/p ">Message: Your fund transfer was completed successfully.</p>
+            <p class="- topic/p ">Date: 2026-11-03</p>
+            <p class="- topic/p ">Read: No</p>
+        </section>
+        <section class="- topic/section " id="unique_7_Connect_42_section_xj2_w54_clc" nd:nd-id="section_xj2_w54_clc">
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_7_Connect_42_section_dhp_z54_clc" nd:nd-id="section_dhp_z54_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">12. HTTP Status Codes</b></title>
+            <p class="- topic/p ">The SmartBank APIs use standard HTTP status codes to indicate the result of a
+                request.</p>
+            <ul class="- topic/ul " id="unique_7_Connect_42_ul_npx_2v4_clc" nd:nd-id="ul_npx_2v4_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">200 – Request completed successfully.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">201 – Resource created successfully.</p>
+                </li>
+                <li class="- topic/li ">400  – Invalid request</li>
+                <li class="- topic/li ">401  – Authentication required or invalid</li>
+                <li class="- topic/li ">403  – Access denied</li>
+                <li class="- topic/li ">404  – Requested resource not found</li>
+                <li class="- topic/li ">500  – Internal server error</li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_7_Connect_42_section_ugp_z54_clc" nd:nd-id="section_ugp_z54_clc">
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_7_Connect_42_section_o5t_xv4_clc" nd:nd-id="section_o5t_xv4_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">13. Error Response</b></title>
+            <p class="- topic/p ">When an API request fails, the application returns an error response with a status
+                and message.</p>
+            <p class="- topic/p ">Sample Error Response:</p>
+            <p class="- topic/p ">Status: error</p>
+            <p class="- topic/p ">Message: Invalid request</p>
+            <p class="- topic/p ">Error Code: BAD_REQUEST</p>
+        </section>
+        <section class="- topic/section " id="unique_7_Connect_42_section_d5t_xv4_clc" nd:nd-id="section_d5t_xv4_clc">
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_7_Connect_42_section_vnw_zv4_clc" nd:nd-id="section_vnw_zv4_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">14. API Security Guidelines</b></title>
+            <p class="- topic/p ">The following guidelines help protect API requests and customer information:</p>
+            <ul class="- topic/ul " id="unique_7_Connect_42_ul_yl5_cw4_clc" nd:nd-id="ul_yl5_cw4_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Use HTTPS for API communication.</p>
+                </li>
+                <li class="- topic/li ">Validate all incoming request parameters.</li>
+                <li class="- topic/li ">Require authentication for protected endpoints.</li>
+                <li class="- topic/li ">Do not expose passwords or access tokens in error messages.</li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Protect customer information from unauthorized access.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Apply appropriate access permissions.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Handle authentication failures securely.</p>
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_7_Connect_42_section_inw_zv4_clc" nd:nd-id="section_inw_zv4_clc">
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_7_Connect_42_section_kb4_kw4_clc" nd:nd-id="section_kb4_kw4_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">15. Conclusion</b></title>
+            <p class="- topic/p ">The SmartBank API Reference describes the proposed APIs used by the digital banking
+                application. It provides endpoint details, request methods, parameters, sample
+                requests, responses, and status codes.</p>
+            <p class="- topic/p ">This reference helps developers and technical teams understand how the different
+                SmartBank services communicate with each other.</p>
+        </section>
+        <section class="- topic/section " id="unique_7_Connect_42_section_z14_kw4_clc" nd:nd-id="section_z14_kw4_clc">
+            <p class="- topic/p "> </p>
+        </section>
+    </refbody>
+</reference><reference break-before="true" is-chapter="true" class="- topic/topic       reference/reference " id="unique_3" topicrefclass="- map/topicref " nd:nd-id="smartbank_troubleshooting_guide" oid="smartbank_troubleshooting_guide" specializations="@props/deliveryTarget">
+    <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">SmartBank Troubleshooting Guide</ph></title>
+    <refbody class="- topic/body        reference/refbody ">
+        <section class="- topic/section " id="unique_3_Connect_42_section_jxw_jx4_clc" nd:nd-id="section_jxw_jx4_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">1. Introduction</b></title>
+            <p class="- topic/p ">The SmartBank Troubleshooting Guide helps customers and administrators identify and
+                resolve common problems while using the SmartBank digital banking application.</p>
+            <p class="- topic/p ">It provides possible causes and suggested solutions to help users resolve issues
+                quickly and continue using the application.                   </p>
+        </section>
+        <section class="- topic/section " id="unique_3_Connect_42_section_gcy_mx4_clc" nd:nd-id="section_gcy_mx4_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">2. Purpose of This Guide</b></title>
+            <ul class="- topic/ul " id="unique_3_Connect_42_ul_rgk_yx4_clc" nd:nd-id="ul_rgk_yx4_clc">
+                <li class="- topic/li ">Identify common application problems.</li>
+                <li class="- topic/li ">Explain possible causes of errors.</li>
+                <li class="- topic/li ">Provide simple troubleshooting steps.</li>
+                <li class="- topic/li ">Help users resolve basic technical issues.
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_3_Connect_42_section_w22_2y4_clc" nd:nd-id="section_w22_2y4_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">3. Login Problems</b></title>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Problem:</b> Unable to log in to SmartBank.</p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Possible Causes:</b></p>
+            <p class="- topic/p ">
+                <ul class="- topic/ul " id="unique_3_Connect_42_ul_mqk_dz4_clc" nd:nd-id="ul_mqk_dz4_clc">
+                    <li class="- topic/li ">Incorrect username.</li>
+                    <li class="- topic/li ">Incorrect password.</li>
+                    <li class="- topic/li ">Internet connection problems.</li>
+                    <li class="- topic/li ">Account temporarily locked.
+                    </li>
+                </ul>
+            </p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Suggested Solutions:</b></p>
+            <p class="- topic/p ">
+                <ul class="- topic/ul " id="unique_3_Connect_42_ul_nqk_dz4_clc" nd:nd-id="ul_nqk_dz4_clc">
+                    <li class="- topic/li ">Check the username and password.</li>
+                    <li class="- topic/li ">Make sure the internet connection is working.</li>
+                    <li class="- topic/li ">Use the Forgot Password option to reset the password.</li>
+                    <li class="- topic/li ">Contact customer support if the problem continues.
+                    </li>
+                </ul>
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_3_Connect_42_section_nrk_dz4_clc" nd:nd-id="section_nrk_dz4_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">4. Registration Problems</b></title>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Problem:</b> Unable to create a new customer account.</p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Possible Causes:</b></p>
+            <ul class="- topic/ul " id="unique_3_Connect_42_ul_ssy_hz4_clc" nd:nd-id="ul_ssy_hz4_clc">
+                <li class="- topic/li ">Missing required information.</li>
+                <li class="- topic/li ">Invalid email address.</li>
+                <li class="- topic/li ">Incorrect mobile number.</li>
+                <li class="- topic/li ">Username already registered
+                </li>
+            </ul>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Suggested Solutions:</b></p>
+            <ul class="- topic/ul " id="unique_3_Connect_42_ul_k4b_nz4_clc" nd:nd-id="ul_k4b_nz4_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Complete all required fields.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Enter a valid email address.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Check the mobile number.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Try a different username if the selected username is already registered.
+                    </p>
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_3_Connect_42_section_nm4_4z4_clc" nd:nd-id="section_nm4_4z4_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">5. Dashboard Not Loading</b></title>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Problem:</b> The SmartBank dashboard does not load properly.</p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Possible Causes:</b></p>
+            <ul class="- topic/ul " id="unique_3_Connect_42_ul_nv4_tz4_clc" nd:nd-id="ul_nv4_tz4_clc">
+                <li class="- topic/li ">Slow internet connection.</li>
+                <li class="- topic/li ">Browser problems.</li>
+                <li class="- topic/li ">Temporary application issue.</li>
+                <li class="- topic/li ">Server unavailable.</li>
+            </ul>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Suggested Solutions:</b></p>
+            <ul class="- topic/ul " id="unique_3_Connect_42_ul_if5_wz4_clc" nd:nd-id="ul_if5_wz4_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Check the internet connection.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Refresh the application page.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Clear the browser cache.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Try using an updated browser.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Contact technical support if the problem continues.
+                    </p>
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_3_Connect_42_section_yv1_yz4_clc" nd:nd-id="section_yv1_yz4_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">6. Account Balance Not Displaying</b></title>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Problem:</b> The account balance is not displayed.</p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Possible Causes:</b></p>
+            <ul class="- topic/ul " id="unique_3_Connect_42_ul_x24_s1p_clc" nd:nd-id="ul_x24_s1p_clc">
+                <li class="- topic/li ">Temporary connection problem.</li>
+                <li class="- topic/li ">Account information not loading.</li>
+                <li class="- topic/li ">Session expired.</li>
+                <li class="- topic/li ">Server communication error.</li>
+            </ul>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Suggested Solutions:</b></p>
+            <ul class="- topic/ul " id="unique_3_Connect_42_ul_myx_51p_clc" nd:nd-id="ul_myx_51p_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Log in again to SmartBank.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Check the internet connection.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Open the Balance Enquiry section again.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Contact customer support if the balance is still unavailable.
+                    </p>
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_3_Connect_42_section_flg_w1p_clc" nd:nd-id="section_flg_w1p_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">7. Fund Transfer Problems</b>
+            </title>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Problem:</b> Unable to complete a fund transfer.</p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Possible Causes:</b></p>
+            <ul class="- topic/ul " id="unique_3_Connect_42_ul_zhf_xhp_clc" nd:nd-id="ul_zhf_xhp_clc">
+                <li class="- topic/li ">Incorrect recipient account number.</li>
+                <li class="- topic/li ">Invalid transfer amount.</li>
+                <li class="- topic/li ">Insufficient account balance.</li>
+                <li class="- topic/li ">Network interruption.</li>
+                <li class="- topic/li ">Transaction rejected by the system.</li>
+            </ul>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Suggested Solutions:</b></p>
+            <ul class="- topic/ul " id="unique_3_Connect_42_ul_sbx_zhp_clc" nd:nd-id="ul_sbx_zhp_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Verify the recipient account number.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Check the transfer amount.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Ensure sufficient available balance.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Check the transaction status before attempting another transfer.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Contact customer support if the issue continues.</p>
+                </li>
+            </ul>
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_3_Connect_42_section_o4h_b3p_clc" nd:nd-id="section_o4h_b3p_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">8. Transaction History Not Displaying</b></title>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Problem:</b> Transaction details are not displayed.</p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Possible Causes:</b></p>
+            <ul class="- topic/ul " id="unique_3_Connect_42_ul_e2t_23p_clc" nd:nd-id="ul_e2t_23p_clc">
+                <li class="- topic/li ">Incorrect date filter.</li>
+                <li class="- topic/li ">Temporary application issue.</li>
+                <li class="- topic/li ">Internet connection problem.</li>
+                <li class="- topic/li ">Transaction information not available.</li>
+            </ul>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Suggested Solutions:</b></p>
+            <ul class="- topic/ul " id="unique_3_Connect_42_ul_ald_h3p_clc" nd:nd-id="ul_ald_h3p_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Check the selected date range.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Refresh the Transaction History page.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Check the internet connection.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Log in again and retry.
+                    </p>
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_3_Connect_42_section_zt2_33p_clc" nd:nd-id="section_zt2_33p_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">9. Password Reset Problems</b></title>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Problem:</b> Password reset instructions are not received.</p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Possible Causes:</b></p>
+            <ul class="- topic/ul " id="unique_3_Connect_42_ul_tdv_l3p_clc" nd:nd-id="ul_tdv_l3p_clc">
+                <li class="- topic/li ">Incorrect registered email address.</li>
+                <li class="- topic/li ">Email delivery delay.</li>
+                <li class="- topic/li ">Message available in the spam folder.</li>
+                <li class="- topic/li ">Temporary email service issue.</li>
+            </ul>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Suggested Solutions:</b></p>
+            <ul class="- topic/ul " id="unique_3_Connect_42_ul_ys5_n3p_clc" nd:nd-id="ul_ys5_n3p_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Verify the registered email address.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Check the spam or junk folder.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Wait a few minutes and try again.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Contact customer support if the instructions are not received.
+                    </p>
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_3_Connect_42_section_n3q_43p_clc" nd:nd-id="section_n3q_43p_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">10. Notification Problems</b></title>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Problem:</b> SmartBank notifications are not displayed.</p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Possible Causes:</b></p>
+            <ul class="- topic/ul " id="unique_3_Connect_42_ul_dfg_t3p_clc" nd:nd-id="ul_dfg_t3p_clc">
+                <li class="- topic/li ">Notifications are disabled.</li>
+                <li class="- topic/li ">Internet connection problem.</li>
+                <li class="- topic/li ">Application notification settings are incorrect.</li>
+                <li class="- topic/li ">Temporary service issue.</li>
+            </ul>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Suggested Solutions:</b></p>
+            <ul class="- topic/ul " id="unique_3_Connect_42_ul_zpp_v3p_clc" nd:nd-id="ul_zpp_v3p_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Check the notification settings.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Enable notifications if they are disabled.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Check the internet connection.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Refresh the notification section.
+                    </p>
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_3_Connect_42_section_zk3_x3p_clc" nd:nd-id="section_zk3_x3p_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">11. Application Performance Problems</b></title>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Problem:</b> SmartBank is running slowly.</p>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Possible Causes:</b></p>
+            <ul class="- topic/ul " id="unique_3_Connect_42_ul_c41_fjp_clc" nd:nd-id="ul_c41_fjp_clc">
+                <li class="- topic/li ">Slow internet connection.</li>
+                <li class="- topic/li ">Outdated browser.</li>
+                <li class="- topic/li ">Low device storage.</li>
+                <li class="- topic/li ">Too many applications running.</li>
+                <li class="- topic/li ">Temporary server issue.</li>
+            </ul>
+            <p class="- topic/p "><b class="+ topic/ph hi-d/b ">Suggested Solutions:</b></p>
+            <ul class="- topic/ul " id="unique_3_Connect_42_ul_rqm_3jp_clc" nd:nd-id="ul_rqm_3jp_clc">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Check the internet connection.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Close unnecessary applications.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Free up device storage.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Update the browser.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Restart the application.
+                    </p>
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_3_Connect_42_section_n3m_kjp_clc" nd:nd-id="section_n3m_kjp_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">12. General Troubleshooting Checklist</b></title>
+            <p class="- topic/p ">   Use the following checklist before contacting technical support.<ul class="- topic/ul " id="unique_3_Connect_42_ul_mc2_4jp_clc" nd:nd-id="ul_mc2_4jp_clc">
+                    <li class="- topic/li ">Check the internet connection.</li>
+                    <li class="- topic/li ">Verify the login credentials.</li>
+                    <li class="- topic/li ">Refresh the application.</li>
+                    <li class="- topic/li ">Use an updated browser.</li>
+                    <li class="- topic/li ">Clear the browser cache.</li>
+                    <li class="- topic/li ">Check the application status.</li>
+                    <li class="- topic/li ">Restart the application if necessary.</li>
+                    <li class="- topic/li ">Record the error message before reporting the problem.
+                    </li>
+                </ul></p>
+        </section>
+        <section class="- topic/section " id="unique_3_Connect_42_section_y5x_qjp_clc" nd:nd-id="section_y5x_qjp_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">13. When to Contact Customer Support</b></title>
+            <p class="- topic/p ">Contact customer support when:</p>
+            <ul class="- topic/ul " id="unique_3_Connect_42_ul_jgn_glp_clc" nd:nd-id="ul_jgn_glp_clc">
+                <li class="- topic/li ">Login problems continue after resetting the password.</li>
+                <li class="- topic/li ">Account information is incorrect.</li>
+                <li class="- topic/li ">A transaction status is unclear.</li>
+                <li class="- topic/li ">Fund transfer problems remain unresolved.</li>
+                <li class="- topic/li ">The application repeatedly displays errors.</li>
+                <li class="- topic/li ">You notice suspicious account activity.</li>
+            </ul>
+            <p class="- topic/p ">When contacting support, provide the error message, approximate time of the issue,
+                and relevant transaction reference number. Never share your password or access
+                token.</p>
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_3_Connect_42_section_wpr_qlp_clc" nd:nd-id="section_wpr_qlp_clc">
+            <title class="- topic/title "><b class="+ topic/ph hi-d/b ">14. Best Practices</b></title>
+            <p class="- topic/p ">Follow these practices to reduce common application problems:</p>
+            <ul class="- topic/ul " id="unique_3_Connect_42_ul_elx_tlp_clc" nd:nd-id="ul_elx_tlp_clc">
+                <li class="- topic/li ">Always use a stable internet connection.</li>
+                <li class="- topic/li ">Keep the browser or application updated.</li>
+                <li class="- topic/li ">Enter correct account information.</li>
+                <li class="- topic/li ">Protect your login credentials.</li>
+                <li class="- topic/li ">Check transaction status before retrying payments.</li>
+                <li class="- topic/li ">Log out after completing banking activities.</li>
+                <li class="- topic/li ">Report suspicious activities immediately.</li>
+            </ul>
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_3_Connect_42_section_byk_wlp_clc" nd:nd-id="section_byk_wlp_clc">
+            <title class="- topic/title ">15. Conclusion</title>
+            <p class="- topic/p ">The SmartBank Troubleshooting Guide provides solutions for common problems related to
+                login, registration, account balance, fund transfers, transaction history, password
+                resets, and notifications.</p>
+            <p class="- topic/p ">Following these troubleshooting steps helps customers and administrators identify
+                problems and use the SmartBank application more effectively.</p>
+        </section>
+    </refbody>
+</reference><reference break-before="true" is-chapter="true" class="- topic/topic       reference/reference " id="unique_5" topicrefclass="- map/topicref " nd:nd-id="smartbank_security_guide" oid="smartbank_security_guide" specializations="@props/deliveryTarget">
+    <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">SmartBank Security Guide</ph></title>
+    <refbody class="- topic/body        reference/refbody ">
+        <section class="- topic/section " id="unique_5_Connect_42_section_ujr_mmp_clc" nd:nd-id="section_ujr_mmp_clc">
+            <title class="- topic/title ">1. Introduction</title>
+            <p class="- topic/p ">The SmartBank Security Guide explains the security practices used to protect customer
+                information, account details, and banking activities in the SmartBank digital
+                banking application.</p>
+            <p class="- topic/p ">It provides guidelines for customers and administrators to use the application safely
+                and protect sensitive information.                           </p>
+        </section>
+        <section class="- topic/section " id="unique_5_Connect_42_section_sh3_4mp_clc" nd:nd-id="section_sh3_4mp_clc">
+            <title class="- topic/title ">2. Purpose of This Guide</title>
+            <p class="- topic/p ">
+                <ul class="- topic/ul " id="unique_5_Connect_42_ul_wk1_rmp_clc" nd:nd-id="ul_wk1_rmp_clc">
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Explain important security practices.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Protect customer information.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Prevent unauthorized account access.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Promote safe online banking activities.</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Help administrators maintain application security.
+                        </p>
+                    </li>
+                </ul>
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_5_Connect_42_section_dlf_tmp_clc" nd:nd-id="section_dlf_tmp_clc">
+            <title class="- topic/title ">User Authentication</title>
+            <p class="- topic/p ">User authentication verifies the identity of customers before allowing access to
+                their accounts.</p>
+            <p class="- topic/p ">Security Guidelines:</p>
+            <ul class="- topic/ul " id="unique_5_Connect_42_ul_bhv_tmp_clc" nd:nd-id="ul_bhv_tmp_clc">
+                <li class="- topic/li ">Use a valid username and password.</li>
+                <li class="- topic/li ">Create a strong password.</li>
+                <li class="- topic/li ">Never share login credentials.</li>
+                <li class="- topic/li ">Log out after completing banking activities.</li>
+                <li class="- topic/li ">Avoid accessing accounts on untrusted devices.
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_5_Connect_42_section_hnm_1np_clc" nd:nd-id="section_hnm_1np_clc">
+            <title class="- topic/title ">4. Password Security</title>
+            <p class="- topic/p ">Passwords help protect customer accounts from unauthorized access.</p>
+            <p class="- topic/p ">Security Guidelines:</p>
+            <ul class="- topic/ul " id="unique_5_Connect_42_ul_sh2_bnp_clc" nd:nd-id="ul_sh2_bnp_clc">
+                <li class="- topic/li ">Use a strong password containing letters, numbers, and special characters.</li>
+                <li class="- topic/li ">Avoid using personal information in passwords.</li>
+                <li class="- topic/li ">Do not share passwords with anyone.</li>
+                <li class="- topic/li ">Change passwords if suspicious activity is noticed.</li>
+                <li class="- topic/li ">Avoid using the same password across multiple accounts.
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_5_Connect_42_section_lys_2np_clc" nd:nd-id="section_lys_2np_clc">
+            <title class="- topic/title ">5. Data Protection</title>
+            <p class="- topic/p ">Data protection helps keep customer information safe from unauthorized access or
+                misuse.</p>
+            <p class="- topic/p ">Security Guidelines:</p>
+            <ul class="- topic/ul " id="unique_5_Connect_42_ul_x4c_fnp_clc" nd:nd-id="ul_x4c_fnp_clc">
+                <li class="- topic/li ">Protect personal and financial information.</li>
+                <li class="- topic/li ">Use secure communication methods.</li>
+                <li class="- topic/li ">Restrict access to confidential information.</li>
+                <li class="- topic/li ">Do not share customer details without authorization.</li>
+                <li class="- topic/li ">Store sensitive information securely.
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_5_Connect_42_section_mgw_hnp_clc" nd:nd-id="section_mgw_hnp_clc">
+            <title class="- topic/title ">6. Secure Communication</title>
+            <p class="- topic/p ">Secure communication protects information exchanged between the application and its
+                users.</p>
+            <p class="- topic/p ">Security Guidelines:</p>
+            <ul class="- topic/ul " id="unique_5_Connect_42_ul_ihg_3np_clc" nd:nd-id="ul_ihg_3np_clc">
+                <li class="- topic/li ">Use HTTPS for secure communication.</li>
+                <li class="- topic/li ">Avoid using public Wi-Fi for sensitive banking activities.</li>
+                <li class="- topic/li ">Verify the application website address before logging in.</li>
+                <li class="- topic/li ">Do not open suspicious links.</li>
+                <li class="- topic/li ">Keep the browser updated.
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_5_Connect_42_section_epq_knp_clc" nd:nd-id="section_epq_knp_clc">
+            <title class="- topic/title ">7. Account Security</title>
+            <p class="- topic/p ">Account security helps protect customer accounts from unauthorized activities.</p>
+            <p class="- topic/p ">Security Guidelines:</p>
+            <ul class="- topic/ul " id="unique_5_Connect_42_ul_pjz_knp_clc" nd:nd-id="ul_pjz_knp_clc">
+                <li class="- topic/li ">Monitor account activities regularly.</li>
+                <li class="- topic/li ">Check transaction details after making transfers.</li>
+                <li class="- topic/li ">Report suspicious transactions immediately.</li>
+                <li class="- topic/li ">Do not share account information with unknown persons.</li>
+                <li class="- topic/li ">Log out after using shared devices.
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_5_Connect_42_section_exy_nnp_clc" nd:nd-id="section_exy_nnp_clc">
+            <title class="- topic/title ">8. Administrator Security</title>
+            <p class="- topic/p ">Administrators are responsible for maintaining the security of the SmartBank
+                application.</p>
+            <p class="- topic/p ">Security Guidelines:</p>
+            <ul class="- topic/ul " id="unique_5_Connect_42_ul_uzp_4np_clc" nd:nd-id="ul_uzp_4np_clc">
+                <li class="- topic/li ">Use authorized administrator accounts.</li>
+                <li class="- topic/li ">Create strong administrator passwords.</li>
+                <li class="- topic/li ">Restrict access based on user roles.</li>
+                <li class="- topic/li ">Monitor application activities.</li>
+                <li class="- topic/li ">Review customer account information carefully.</li>
+                <li class="- topic/li ">Protect database credentials.</li>
+                <li class="- topic/li ">Remove access when it is no longer required.
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_5_Connect_42_section_brj_rnp_clc" nd:nd-id="section_brj_rnp_clc">
+            <title class="- topic/title ">9. Transaction Security</title>
+            <p class="- topic/p ">Transaction security helps protect financial activities performed through
+                SmartBank.</p>
+            <p class="- topic/p ">Security Guidelines:</p>
+            <ul class="- topic/ul " id="unique_5_Connect_42_ul_el5_rnp_clc" nd:nd-id="ul_el5_rnp_clc">
+                <li class="- topic/li ">Verify recipient account details before transferring money.</li>
+                <li class="- topic/li ">Check the transfer amount before confirmation.</li>
+                <li class="- topic/li ">Review transaction status after completing a transfer.</li>
+                <li class="- topic/li ">Never share transaction authentication codes.</li>
+                <li class="- topic/li ">Report unknown transactions immediately.
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_5_Connect_42_section_dxz_5np_clc" nd:nd-id="section_dxz_5np_clc">
+            <title class="- topic/title ">10. Common Security Threats</title>
+            <p class="- topic/p ">Users and administrators should be aware of common online security threats.</p>
+            <ul class="- topic/ul " id="unique_5_Connect_42_ul_c3k_vnp_clc" nd:nd-id="ul_c3k_vnp_clc">
+                <li class="- topic/li ">Phishing:Fraudulent messages or websites designed to steal personal
+                    information.</li>
+                <li class="- topic/li ">Malware:Malicious software that can damage devices or access information.</li>
+                <li class="- topic/li ">Unauthorized Access:Accessing an account without permission.</li>
+                <li class="- topic/li ">Password Theft:Stealing login credentials to access an account.</li>
+                <li class="- topic/li ">Data Breach:Unauthorized access to confidential information.
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_5_Connect_42_section_n1b_2np_clc" nd:nd-id="section_n1b_2np_clc">
+            <title class="- topic/title ">11. Security Best Practices</title>
+            <ol class="- topic/ol ">
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Use strong and unique passwords.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Keep devices and browsers updated.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Avoid clicking suspicious links.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Never share passwords or access tokens.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Use secure internet connections.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Monitor account activities regularly.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Report security problems immediately.</p>
+                </li>
+                <li class="- topic/li ">
+                    <p class="- topic/p ">Log out after completing banking activities.
+                    </p>
+                </li>
+            </ol>
+        </section>
+        <section class="- topic/section " id="unique_5_Connect_42_section_e3t_c4p_clc" nd:nd-id="section_e3t_c4p_clc">
+            <title class="- topic/title ">12. Reporting Security Issues</title>
+            <p class="- topic/p ">Customers and administrators should report security problems as soon as they are
+                identified.</p>
+            <p class="- topic/p ">Report the following activities:</p>
+            <ul class="- topic/ul " id="unique_5_Connect_42_ul_hnl_d4p_clc" nd:nd-id="ul_hnl_d4p_clc">
+                <li class="- topic/li ">Unknown account access.</li>
+                <li class="- topic/li ">Suspicious transactions.</li>
+                <li class="- topic/li ">Unexpected password changes.</li>
+                <li class="- topic/li ">Unauthorized account activities.</li>
+                <li class="- topic/li ">Suspicious emails or messages.</li>
+            </ul>
+            <p class="- topic/p ">When reporting a security issue:</p>
+            <ul class="- topic/ul " id="unique_5_Connect_42_ul_kdw_24p_clc" nd:nd-id="ul_kdw_24p_clc">
+                <li class="- topic/li ">Describe the problem clearly.</li>
+                <li class="- topic/li ">Mention the approximate time of the incident.</li>
+                <li class="- topic/li ">Provide relevant transaction reference details.</li>
+                <li class="- topic/li ">Do not share passwords or access tokens.
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_5_Connect_42_section_zf1_h4p_clc" nd:nd-id="section_zf1_h4p_clc">
+            <title class="- topic/title ">13. Security Maintenance</title>
+            <p class="- topic/p ">Regular security maintenance helps protect the application and its information.</p>
+            <ul class="- topic/ul " id="unique_5_Connect_42_ul_fbk_h4p_clc" nd:nd-id="ul_fbk_h4p_clc">
+                <li class="- topic/li ">Review user access permissions.</li>
+                <li class="- topic/li ">Update application software regularly.</li>
+                <li class="- topic/li ">Monitor system activities.</li>
+                <li class="- topic/li ">Review security settings.</li>
+                <li class="- topic/li ">Protect database access credentials.</li>
+                <li class="- topic/li ">Check for unusual application activities.
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_5_Connect_42_section_vwm_k4p_clc" nd:nd-id="section_vwm_k4p_clc">
+            <title class="- topic/title ">14. Conclusion</title>
+            <p class="- topic/p ">The SmartBank Security Guide explains important practices for protecting customer
+                information, account access, and banking activities.</p>
+            <p class="- topic/p ">Following these guidelines helps customers and administrators use the SmartBank
+                application more safely and responsibly.</p>
+        </section>
+        <section class="- topic/section " id="unique_5_Connect_42_section_ncf_xmp_clc" nd:nd-id="section_ncf_xmp_clc">
+            <title class="- topic/title "> </title>
+        </section>
+        <section class="- topic/section " id="unique_5_Connect_42_section_rh3_4mp_clc" nd:nd-id="section_rh3_4mp_clc">
+            <p class="- topic/p "> </p>
+            <p class="- topic/p "> </p>
+        </section>
+    </refbody>
+</reference><reference break-before="true" is-chapter="true" class="- topic/topic       reference/reference " id="unique_8" topicrefclass="- map/topicref " nd:nd-id="smartbank_release_notes" oid="smartbank_release_notes" specializations="@props/deliveryTarget">
+    <title class="- topic/title "><ph class="- topic/ph topic/title-wrapper ">SmartBank Release Notes</ph></title>
+    <refbody class="- topic/body        reference/refbody ">
+        <section class="- topic/section " id="unique_8_Connect_42_section_r4w_w4p_clc" nd:nd-id="section_r4w_w4p_clc">
+            <title class="- topic/title ">1. Introduction</title>
+            <p class="- topic/p ">The SmartBank Release Notes provide information about the features, improvements, and
+                changes included in the SmartBank digital banking application.</p>
+            <p class="- topic/p ">This document describes the initial sample release of SmartBank.
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_8_Connect_42_section_ocy_y4p_clc" nd:nd-id="section_ocy_y4p_clc">
+            <title class="- topic/title ">2. Release Information</title>
+            <p class="- topic/p ">
+                <ul class="- topic/ul " id="unique_8_Connect_42_ul_dpd_cpp_clc" nd:nd-id="ul_dpd_cpp_clc">
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Product Name: SmartBank Digital Banking Application</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Version: 1.0</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Release Type: Initial Release</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Release Date: 03 November 2026</p>
+                    </li>
+                    <li class="- topic/li ">
+                        <p class="- topic/p ">Product Category: Digital Banking Application
+                        </p>
+                    </li>
+                </ul>
+            </p>
+        </section>
+        <section class="- topic/section " id="unique_8_Connect_42_section_wvj_dpp_clc" nd:nd-id="section_wvj_dpp_clc">
+            <title class="- topic/title ">3. New Customer Features</title>
+            <p class="- topic/p ">The initial release includes the following customer features:</p>
+            <ul class="- topic/ul " id="unique_8_Connect_42_ul_igd_3pp_clc" nd:nd-id="ul_igd_3pp_clc">
+                <li class="- topic/li ">Customer Registration: Allows new users to create an account.</li>
+                <li class="- topic/li ">Customer Login: Allows registered users to access the application.</li>
+                <li class="- topic/li ">Dashboard: Displays account information and available services.</li>
+                <li class="- topic/li ">Balance Enquiry: Allows users to view their account balance.</li>
+                <li class="- topic/li ">Fund Transfer: Provides an option to transfer money.</li>
+                <li class="- topic/li ">Transaction History: Displays previous transactions.</li>
+                <li class="- topic/li ">Password Reset: Allows users to reset forgotten passwords.</li>
+                <li class="- topic/li ">Notifications: Displays important account-related notifications.
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_8_Connect_42_section_nmr_lpp_clc" nd:nd-id="section_nmr_lpp_clc">
+            <title class="- topic/title ">4. Administrator Features</title>
+            <p class="- topic/p ">  The application includes the following administrator features:<ul class="- topic/ul " id="unique_8_Connect_42_ul_ep4_qpp_clc" nd:nd-id="ul_ep4_qpp_clc">
+                    <li class="- topic/li ">Customer Management: Allows administrators to manage customer details.</li>
+                    <li class="- topic/li ">Account Management: Helps administrators manage account information.</li>
+                    <li class="- topic/li ">Transaction Monitoring: Allows administrators to monitor transactions.</li>
+                    <li class="- topic/li ">User Access Management: Helps control user access permissions.</li>
+                    <li class="- topic/li ">Notification Management: Allows administrators to manage notifications.
+                    </li>
+                </ul></p>
+        </section>
+        <section class="- topic/section " id="unique_8_Connect_42_section_hgx_spp_clc" nd:nd-id="section_hgx_spp_clc">
+            <title class="- topic/title ">5. API Support</title>
+            <p class="- topic/p ">The proposed API documentation covers the following services:</p>
+            <ul class="- topic/ul " id="unique_8_Connect_42_ul_pzq_wpp_clc" nd:nd-id="ul_pzq_wpp_clc">
+                <li class="- topic/li ">Customer Registration API</li>
+                <li class="- topic/li ">Customer Login API</li>
+                <li class="- topic/li ">Account Balance API</li>
+                <li class="- topic/li ">Fund Transfer API</li>
+                <li class="- topic/li ">Transaction History API</li>
+                <li class="- topic/li ">Password Reset API</li>
+                <li class="- topic/li ">Notification API
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_8_Connect_42_section_pt5_1qp_clc" nd:nd-id="section_pt5_1qp_clc">
+            <title class="- topic/title ">6. Security Improvements</title>
+            <p class="- topic/p ">The initial release documentation includes the following security guidelines:</p>
+            <ul class="- topic/ul " id="unique_8_Connect_42_ul_fw3_bqp_clc" nd:nd-id="ul_fw3_bqp_clc">
+                <li class="- topic/li ">Use secure HTTPS communication.</li>
+                <li class="- topic/li ">Protect user accounts through authentication.</li>
+                <li class="- topic/li ">Follow strong password guidelines.</li>
+                <li class="- topic/li ">Restrict administrator access based on permissions.</li>
+                <li class="- topic/li ">Protect sensitive customer information.</li>
+                <li class="- topic/li ">Use proper error handling for API requests.
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_8_Connect_42_section_jsv_2qp_clc" nd:nd-id="section_jsv_2qp_clc">
+            <title class="- topic/title ">7. Known Limitations</title>
+            <p class="- topic/p ">The following limitations apply to this sample project:</p>
+            <ul class="- topic/ul " id="unique_8_Connect_42_ul_c1j_fqp_clc" nd:nd-id="ul_c1j_fqp_clc">
+                <li class="- topic/li ">SmartBank is a fictional application created for documentation practice.</li>
+                <li class="- topic/li ">Integration with real banking systems is not included.</li>
+                <li class="- topic/li ">Actual money transfers are not performed.</li>
+                <li class="- topic/li ">Real customer account information is not available.</li>
+                <li class="- topic/li ">API endpoints are proposed examples and are not connected to a live
+                    service.</li>
+                <li class="- topic/li ">Actual mobile application availability has not been verified.
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_8_Connect_42_section_vpw_hqp_clc" nd:nd-id="section_vpw_hqp_clc">
+            <title class="- topic/title ">8. System Requirements</title>
+            <p class="- topic/p ">The proposed application requirements are:</p>
+            <ul class="- topic/ul " id="unique_8_Connect_42_ul_qrg_3qp_clc" nd:nd-id="ul_qrg_3qp_clc">
+                <li class="- topic/li ">Operating System: Windows 10 or later, Android, or iOS.</li>
+                <li class="- topic/li ">Browser: Google Chrome, Microsoft Edge, or Mozilla Firefox.</li>
+                <li class="- topic/li ">Internet Connection: Required to access online services.</li>
+                <li class="- topic/li ">Device: Desktop, laptop, tablet, or smartphone.
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_8_Connect_42_section_dcq_kqp_clc" nd:nd-id="section_dcq_kqp_clc">
+            <title class="- topic/title ">9. Future Improvements</title>
+            <p class="- topic/p ">The following features may be considered for future releases:</p>
+            <ul class="- topic/ul " id="unique_8_Connect_42_ul_ob1_lqp_clc" nd:nd-id="ul_ob1_lqp_clc">
+                <li class="- topic/li ">Biometric login support.</li>
+                <li class="- topic/li ">Improved notification services.</li>
+                <li class="- topic/li ">Additional account management features.</li>
+                <li class="- topic/li ">Enhanced transaction security.</li>
+                <li class="- topic/li ">Improved application performance.</li>
+                <li class="- topic/li ">Additional reporting features for administrators.
+                </li>
+            </ul>
+        </section>
+        <section class="- topic/section " id="unique_8_Connect_42_section_g4p_4qp_clc" nd:nd-id="section_g4p_4qp_clc">
+            <title class="- topic/title ">10. Conclusion</title>
+            <p class="- topic/p ">SmartBank Version 1.0 introduces the main features required for a digital banking
+                application.</p>
+            <p class="- topic/p ">These release notes provide an overview of the proposed features, security
+                guidelines, known limitations, and possible future improvements.</p>
+        </section>
+        <section class="- topic/section " id="unique_8_Connect_42_section_wbn_zpp_clc" nd:nd-id="section_wbn_zpp_clc">
+            <p class="- topic/p "> </p>
+        </section>
+        <section class="- topic/section " id="unique_8_Connect_42_section_zlr_lpp_clc" nd:nd-id="section_zlr_lpp_clc">
+            <p class="- topic/p "> </p>
+        </section>
+    </refbody>
+</reference></map>

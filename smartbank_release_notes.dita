@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="smartbank_release_notes">
+    <title>SmartBank Release Notes</title>
+    <refbody>
+        <section id="section_r4w_w4p_clc">
+            <title>1. Introduction</title>
+            <p>The SmartBank Release Notes provide information about the features, improvements, and
+                changes included in the SmartBank digital banking application.</p>
+            <p>This document describes the initial sample release of SmartBank.
+            </p>
+        </section>
+        <section id="section_ocy_y4p_clc">
+            <title>2. Release Information</title>
+            <p>
+                <ul id="ul_dpd_cpp_clc">
+                    <li>
+                        <p>Product Name: SmartBank Digital Banking Application</p>
+                    </li>
+                    <li>
+                        <p>Version: 1.0</p>
+                    </li>
+                    <li>
+                        <p>Release Type: Initial Release</p>
+                    </li>
+                    <li>
+                        <p>Release Date: 03 November 2026</p>
+                    </li>
+                    <li>
+                        <p>Product Category: Digital Banking Application
+                        </p>
+                    </li>
+                </ul>
+            </p>
+        </section>
+        <section id="section_wvj_dpp_clc">
+            <title>3. New Customer Features</title>
+            <p>The initial release includes the following customer features:</p>
+            <ul id="ul_igd_3pp_clc">
+                <li>Customer Registration: Allows new users to create an account.</li>
+                <li>Customer Login: Allows registered users to access the application.</li>
+                <li>Dashboard: Displays account information and available services.</li>
+                <li>Balance Enquiry: Allows users to view their account balance.</li>
+                <li>Fund Transfer: Provides an option to transfer money.</li>
+                <li>Transaction History: Displays previous transactions.</li>
+                <li>Password Reset: Allows users to reset forgotten passwords.</li>
+                <li>Notifications: Displays important account-related notifications.
+                </li>
+            </ul>
+        </section>
+        <section id="section_nmr_lpp_clc">
+            <title>4. Administrator Features</title>
+            <p>  The application includes the following administrator features:<ul
+                    id="ul_ep4_qpp_clc">
+                    <li>Customer Management: Allows administrators to manage customer details.</li>
+                    <li>Account Management: Helps administrators manage account information.</li>
+                    <li>Transaction Monitoring: Allows administrators to monitor transactions.</li>
+                    <li>User Access Management: Helps control user access permissions.</li>
+                    <li>Notification Management: Allows administrators to manage notifications.
+                    </li>
+                </ul></p>
+        </section>
+        <section id="section_hgx_spp_clc">
+            <title>5. API Support</title>
+            <p>The proposed API documentation covers the following services:</p>
+            <ul id="ul_pzq_wpp_clc">
+                <li>Customer Registration API</li>
+                <li>Customer Login API</li>
+                <li>Account Balance API</li>
+                <li>Fund Transfer API</li>
+                <li>Transaction History API</li>
+                <li>Password Reset API</li>
+                <li>Notification API
+                </li>
+            </ul>
+        </section>
+        <section id="section_pt5_1qp_clc">
+            <title>6. Security Improvements</title>
+            <p>The initial release documentation includes the following security guidelines:</p>
+            <ul id="ul_fw3_bqp_clc">
+                <li>Use secure HTTPS communication.</li>
+                <li>Protect user accounts through authentication.</li>
+                <li>Follow strong password guidelines.</li>
+                <li>Restrict administrator access based on permissions.</li>
+                <li>Protect sensitive customer information.</li>
+                <li>Use proper error handling for API requests.
+                </li>
+            </ul>
+        </section>
+        <section id="section_jsv_2qp_clc">
+            <title>7. Known Limitations</title>
+            <p>The following limitations apply to this sample project:</p>
+            <ul id="ul_c1j_fqp_clc">
+                <li>SmartBank is a fictional application created for documentation practice.</li>
+                <li>Integration with real banking systems is not included.</li>
+                <li>Actual money transfers are not performed.</li>
+                <li>Real customer account information is not available.</li>
+                <li>API endpoints are proposed examples and are not connected to a live
+                    service.</li>
+                <li>Actual mobile application availability has not been verified.
+                </li>
+            </ul>
+        </section>
+        <section id="section_vpw_hqp_clc">
+            <title>8. System Requirements</title>
+            <p>The proposed application requirements are:</p>
+            <ul id="ul_qrg_3qp_clc">
+                <li>Operating System: Windows 10 or later, Android, or iOS.</li>
+                <li>Browser: Google Chrome, Microsoft Edge, or Mozilla Firefox.</li>
+                <li>Internet Connection: Required to access online services.</li>
+                <li>Device: Desktop, laptop, tablet, or smartphone.
+                </li>
+            </ul>
+        </section>
+        <section id="section_dcq_kqp_clc">
+            <title>9. Future Improvements</title>
+            <p>The following features may be considered for future releases:</p>
+            <ul id="ul_ob1_lqp_clc">
+                <li>Biometric login support.</li>
+                <li>Improved notification services.</li>
+                <li>Additional account management features.</li>
+                <li>Enhanced transaction security.</li>
+                <li>Improved application performance.</li>
+                <li>Additional reporting features for administrators.
+                </li>
+            </ul>
+        </section>
+        <section id="section_g4p_4qp_clc">
+            <title>10. Conclusion</title>
+            <p>SmartBank Version 1.0 introduces the main features required for a digital banking
+                application.</p>
+            <p>These release notes provide an overview of the proposed features, security
+                guidelines, known limitations, and possible future improvements.</p>
+        </section>
+        <section id="section_wbn_zpp_clc">
+            <p> </p>
+        </section>
+        <section id="section_zlr_lpp_clc">
+            <p> </p>
+        </section>
+    </refbody>
+</reference>
